@@ -1,6 +1,6 @@
 # Build the two-page Power BI dashboard
 
-The data and measures are ready. **The dashboard itself has not been built**, and the measures have not been run in Power BI yet. Use the check numbers below as you go.
+The finished dashboard is [dubai_property.pbix](dubai_property.pbix). To refresh it on another computer, choose **Transform data > Edit parameters** and set `DataFolder` to your own copy of `outputs\sample`. The steps below rebuild it by hand. Use the check numbers as you go.
 
 ## 1. Load the data
 
@@ -40,7 +40,7 @@ Title: the finding, for example "More sales, not higher prices, drove growth in 
 | Slicer, single select | `mart_area_growth[area]` |
 | Waterfall or 3 cards | Volume Effect, Price Effect, Mix Effect |
 | Clustered bar | Axis `mart_sales[home_type]`; value Median Price per sqm; legend `mart_sales[period]` |
-| Line | Axis `mart_sales[transaction_date]` by month; value count of `transaction_number` |
+| Line | Axis `sale_month` (an added column: the first day of the month of `transaction_date`); value count of `transaction_number` |
 
 Check: for Area F the three effects are **+211.9m**, **+10.6m** and **+38.1m** AED.
 
