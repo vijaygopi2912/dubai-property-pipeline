@@ -83,7 +83,6 @@ Run either Airflow or the command line at one time, not both: DuckDB allows one 
 | `powerbi/` | The two-page dashboard, its measures and a guide to rebuild it |
 | [Project manual](docs/project-manual.md) | The project explained in pictures |
 | [Business summary](docs/business-summary.md) | One page for a manager |
-| [Interview prep](docs/interview-prep.md) | Likely questions and answers |
 | [Real data guide](docs/real-data-guide.md) | How to run it on DLD files you download |
 | [BigQuery guide](docs/bigquery-guide.md) | An example setup, not run |
 
