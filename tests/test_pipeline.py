@@ -9,6 +9,9 @@ import duckdb
 import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from pipeline import Run  # noqa: E402
+
 with next((ROOT / "data/sample").glob("*.csv")).open(encoding="utf-8") as f:
     HEADER = next(csv.reader(f))
 
@@ -39,6 +42,7 @@ class Pipeline:
         self.folder, self.inbox = folder, folder / "inbox"
         self.inbox.mkdir()
         monkeypatch.setenv("PIPELINE_WORKSPACE", str(folder))
+        monkeypatch.setenv("AS_OF_DATE", "2026-12-15")
 
     def add(self, name, rows, header=HEADER):
         with (self.inbox / name).open("w", newline="", encoding="utf-8") as f:
@@ -49,11 +53,11 @@ class Pipeline:
         return subprocess.run(command, cwd=ROOT, capture_output=True, text=True).returncode
 
     def query(self, sql):
-        with duckdb.connect(str(self.folder / "warehouse/sample.duckdb")) as con:
+        with duckdb.connect(str(self.folder / "warehouse/real.duckdb")) as con:
             return con.execute(sql).fetchall()
 
     def published(self):
-        return {p.name: p.read_bytes() for p in (self.folder / "outputs/sample").glob("*")}
+        return {p.name: p.read_bytes() for p in (self.folder / "outputs/real").glob("*")}
 
     def alerts(self):
         return "\n".join(p.read_text(encoding="utf-8") for p in (self.folder / "alerts").glob("*.md"))
@@ -119,6 +123,14 @@ def test_missing_column_stops_the_run(pipeline):
     pipeline.add("2026-12-01.csv", [row[1:] for row in two_years()], header=HEADER[1:])
     assert pipeline.run() == 1
     assert "missing columns: transaction_number" in pipeline.alerts()
+
+
+def test_real_and_simulated_files_stay_apart(pipeline):
+    pipeline.add("2026-12-01_SIMULATED.csv", two_years())
+    assert pipeline.run() == 1
+    assert "must stay apart" in pipeline.alerts()
+    assert Run("data/real/may").name == Run(str(pipeline.inbox)).name == "real"
+    assert Run("data/sample").name == Run("data/bad").name == "sample"
 
 
 def test_stale_data_is_not_published(pipeline, monkeypatch):

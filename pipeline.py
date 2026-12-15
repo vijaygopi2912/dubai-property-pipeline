@@ -61,7 +61,9 @@ class Run:
     def __init__(self, source):
         workspace = Path(os.environ.get("PIPELINE_WORKSPACE", ROOT))
         self.source = (ROOT / source).resolve()
-        self.name = "real" if self.source == ROOT / "data" / "real" else "sample"
+        # outputs/sample is committed to Git, so only the two simulated folders may write there.
+        simulated = (ROOT / "data" / "sample", ROOT / "data" / "bad")
+        self.name = "sample" if self.source in simulated else "real"
         self.warehouse = workspace / "warehouse" / f"{self.name}.duckdb"
         self.outputs = workspace / "outputs" / self.name
         self.alerts = workspace / "alerts"
@@ -98,6 +100,12 @@ def load(run):
     files = new_files(run)
     if not files:
         raise PipelineError(f"No new files in {run.source}")
+    misplaced = [p.name for p, _ in files if ("simulated" in p.name.lower()) != (run.name == "sample")]
+    if misplaced:
+        raise PipelineError(
+            "Real and simulated files must stay apart. data/sample and data/bad take only files with "
+            f"SIMULATED in the name, and other folders take none of them: {', '.join(misplaced)}"
+        )
     with run.connect() as con:
         fields = ", ".join(f"{name} varchar" for name in COLUMNS)
         con.execute(f"create or replace table raw.landing ({fields}, source_file varchar, file_hash varchar)")
