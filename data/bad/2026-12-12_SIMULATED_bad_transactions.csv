@@ -1,0 +1,11 @@
+Transaction Number,Transaction Date,Transaction Type,Transaction sub type,Registration type,Is Free Hold?,Usage,Area,Property Type,Property Sub Type,Amount,Transaction Size (sq.m),Property Size (sq.m),Room(s),Parking,Nearest Metro,Nearest Mall,Nearest Landmark,No. of Buyer,No. of Seller,Master Project,Project
+SIM-900000,01-12-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,1521860,146.95,146.95,3 B/R,1,,,,1,2,Master Project A,Project A4
+SIM-900000,02-12-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area B,Unit,Flat,2832302,124.02,124.02,3 B/R,0,,,,1,1,Master Project B,Project B2
+SIM-900002,03-12-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area C,Villa,Villa,5325168,395.13,395.13,5 B/R,0,,,,1,1,Master Project C,Project C4
+SIM-900003,04-12-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Villa,Villa,-3763364,354.63,354.63,5 B/R,0,,,,2,2,Master Project D,Project D1
+SIM-900004,05-12-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1143877,77.89,77.89,1 B/R,2,,,,2,1,Master Project E,Project E4
+SIM-900005,06-12-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,2727652,0,219.71,3 B/R,2,,,,2,2,Master Project F,Project F3
+SIM-900006,07-12-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Unit,Flat,2393355,155.53,155.53,3 B/R,2,,,,2,1,Master Project G,Project G3
+SIM-900007,01-01-2031,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,450031,39.63,39.63,Studio,1,,,,1,2,Master Project H,Project H4
+SIM-900008,09-12-2026,Sales,Sale,Ready,Free Hold,Residential,Area I,Unit,Flat,2240778,75.19,75.19,1 B/R,1,,,,2,1,Master Project I,Project I1
+SIM-900009,10-12-2026,Sales,Sale,Off-Plan,Free Hold,Residential,,Unit,Flat,527738,35.42,35.42,Studio,0,,,,2,2,Master Project J,Project J3

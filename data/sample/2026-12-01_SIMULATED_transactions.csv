@@ -1,0 +1,1050 @@
+Transaction Number,Transaction Date,Transaction Type,Transaction sub type,Registration type,Is Free Hold?,Usage,Area,Property Type,Property Sub Type,Amount,Transaction Size (sq.m),Property Size (sq.m),Room(s),Parking,Nearest Metro,Nearest Mall,Nearest Landmark,No. of Buyer,No. of Seller,Master Project,Project
+SIM-000176,07-01-2025,Gifts,Grant,Ready,Free Hold,Residential,Area A,Unit,Flat,862774,70.73,70.73,1 B/R,0,,,,1,2,Master Project A,Project A3
+SIM-000440,26-02-2025,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,935313,39.3,39.3,Studio,1,,,,2,2,Master Project G,Project G3
+SIM-000449,14-02-2025,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,2082167,125.23,125.23,3 B/R,0,,,,1,2,Master Project G,Project G4
+SIM-001667,03-08-2025,Sales,Sale,Ready,Free Hold,Residential,Area J,Villa,Villa,2168312,210.16,210.16,3 B/R,2,,,,2,2,Master Project J,Project J3
+SIM-002128,04-11-2025,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area B,Unit,Flat,1580547,97.69,97.69,2 B/R,0,,,,2,2,Master Project B,Project B3
+SIM-004306,10-08-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,1886549,146.77,146.77,3 B/R,1,,,,2,2,Master Project A,Project A2
+SIM-004307,10-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Villa,Villa,2241649,220.16,220.16,3 B/R,1,,,,2,2,Master Project A,Project A1
+SIM-004308,13-08-2026,Sales,Sale,Off-Plan,Free Hold,Commercial,Area A,Unit,Office,812671,72.55,72.55,,1,,,,1,1,Master Project A,Project A1
+SIM-004309,08-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,1255561,114.24,114.24,2 B/R,0,,,,1,2,Master Project A,Project A3
+SIM-004310,03-08-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,487726,39.69,39.69,Studio,1,,,,2,1,Master Project A,Project A2
+SIM-004311,08-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,592186,36.2,36.2,Studio,0,,,,1,1,Master Project A,Project A4
+SIM-004312,11-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,1312195,105.77,105.77,2 B/R,0,,,,1,1,Master Project A,Project A4
+SIM-004313,22-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Unit,Flat,841983,73.26,73.26,1 B/R,2,,,,2,1,Master Project A,Project A1
+SIM-004314,03-08-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area A,Villa,Villa,2377671,290.11,290.11,4 B/R,0,,,,2,1,Master Project A,Project A1
+SIM-004315,23-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Villa,Villa,1969533,196.81,196.81,3 B/R,0,,,,1,1,Master Project A,Project A1
+SIM-004316,29-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Unit,Flat,978140,85.66,85.66,1 B/R,2,,,,2,1,Master Project A,Project A3
+SIM-004317,05-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,1360885,118.64,118.64,2 B/R,0,,,,2,2,Master Project A,Project A2
+SIM-004318,21-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Villa,Villa,1528920,225.49,225.49,3 B/R,2,,,,1,2,Master Project A,Project A1
+SIM-004319,07-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Villa,Villa,1711389,182.54,182.54,3 B/R,0,,,,1,2,Master Project A,Project A2
+SIM-004320,03-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Villa,Villa,2820799,306.62,306.62,4 B/R,1,,,,1,1,Master Project A,Project A2
+SIM-004321,03-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,AREA A,Unit,Flat,800807,71.36,71.36,1 B/R,0,,,,2,2,Master Project A,Project A4
+SIM-004322,30-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Unit,Flat,944617,73.83,73.83,1 B/R,0,,,,2,1,Master Project A,Project A1
+SIM-004323,16-08-2026,Gifts,Grant,Off-Plan,Free Hold,Residential,Area A,Villa,Villa,3197031,401.01,401.01,5 B/R,2,,,,2,1,Master Project A,Project A2
+SIM-004324,02-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential, Area A ,Villa,Villa,2417241,279.81,279.81,3 B/R,2,,,,1,2,Master Project A,Project A3
+SIM-004325,05-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Villa,Villa,2409927,305.37,305.37,4 B/R,1,,,,1,1,Master Project A,Project A3
+SIM-004326,04-08-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,AREA A,Unit,Flat,826441,73.31,73.31,1 B/R,1,,,,2,2,Master Project A,Project A2
+SIM-004327,09-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,744847,58.98,58.98,1 B/R,2,,,,1,1,Master Project A,Project A2
+SIM-004328,30-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,1192304,89.7,89.7,2 B/R,0,,,,2,2,Master Project A,Project A3
+SIM-004329,01-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Unit,Flat,963737,91.14,91.14,2 B/R,1,,,,2,2,Master Project A,Project A1
+SIM-004330,21-08-2026,Sales,Sale,Ready,Free Hold,Residential,AREA A,Unit,Flat,1595661,149.44,149.44,3 B/R,2,,,,1,2,Master Project A,Project A3
+SIM-004331,05-08-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area A,Unit,Flat,875808,68.17,68.17,1 B/R,1,,,,1,2,Master Project A,Project A4
+SIM-004332,27-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,689759,61.09,61.09,1 B/R,1,,,,2,1,Master Project A,Project A4
+SIM-004333,24-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Unit,Flat,1220248,102.42,102.42,2 B/R,0,,,,2,1,Master Project A,Project A4
+SIM-004334,13-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area B,Unit,Flat,2208932,96.37,96.37,2 B/R,1,,,,2,2,Master Project B,Project B3
+SIM-004335,09-08-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area B,Villa,Villa,5691706,294.78,294.78,4 B/R,1,,,,1,1,Master Project B,Project B4
+SIM-004336,03-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential, Area B ,Unit,Flat,1453027,63.59,63.59,1 B/R,1,,,,1,1,Master Project B,Project B4
+SIM-004337,18-08-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area B,Villa,Villa,2887519,186.02,186.02,3 B/R,2,,,,2,1,Master Project B,Project B2
+SIM-004338,05-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area B,Unit,Flat,2785374,115.9,115.9,2 B/R,0,,,,1,2,Master Project B,Project B2
+SIM-004339,10-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area B,Villa,Villa,6911247,373.24,373.24,5 B/R,1,,,,2,1,Master Project B,Project B3
+SIM-004340,16-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area B,Unit,Flat,1054291,43.94,43.94,Studio,1,,,,2,2,Master Project B,Project B2
+SIM-004341,03-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area B,Unit,Flat,3591196,152.63,152.63,3 B/R,2,,,,1,2,Master Project B,Project B3
+SIM-004342,10-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area B,Unit,Flat,1200210,48.09,48.09,Studio,0,,,,1,1,Master Project B,Project B3
+SIM-004343,21-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,AREA B,Villa,Villa,3884198,212.28,212.28,3 B/R,1,,,,1,1,Master Project B,Project B1
+SIM-004344,29-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area B,Unit,Flat,1871176,65.48,65.48,1 B/R,1,,,,2,2,Master Project B,Project B3
+SIM-004345,10-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential, Area B ,Unit,Flat,4187517,186.41,186.41,3 B/R,1,,,,2,1,Master Project B,Project B1
+SIM-004346,28-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area B,Unit,Flat,2924508,151.16,151.16,3 B/R,1,,,,2,2,Master Project B,Project B2
+SIM-004347,27-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area B,Unit,Flat,771777,35.52,35.52,Studio,0,,,,2,1,Master Project B,Project B1
+SIM-004348,18-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area B,Unit,Flat,1374444,55.97,55.97,1 B/R,2,,,,2,1,Master Project B,Project B1
+SIM-004349,22-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area B,Unit,Flat,3348509,147.65,147.65,3 B/R,0,,,,2,1,Master Project B,Project B1
+SIM-004350,07-08-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential, Area C ,Villa,Villa,4103345,283.88,283.88,4 B/R,2,,,,2,1,Master Project C,Project C3
+SIM-004351,18-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area C,Unit,Flat,2098041,119.25,119.25,2 B/R,1,,,,1,2,Master Project C,Project C2
+SIM-004352,31-08-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area C,Villa,Villa,5076087,382.09,382.09,5 B/R,2,,,,2,2,Master Project C,Project C4
+SIM-004353,18-08-2026,Sales,Sale,Ready,Free Hold,Residential,AREA C,Unit,Flat,1941627,125.67,125.67,2 B/R,2,,,,2,2,Master Project C,Project C1
+SIM-004354,22-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area C,Unit,Flat,1718864,97.9,97.9,2 B/R,1,,,,1,2,Master Project C,Project C4
+SIM-004355,03-08-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area C,Unit,Flat,1537064,74.49,74.49,1 B/R,0,,,,2,2,Master Project C,Project C4
+SIM-004356,20-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area C,Unit,Flat,2087143,121.9,121.9,2 B/R,2,,,,2,2,Master Project C,Project C3
+SIM-004357,31-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area C,Unit,Flat,1313222,47.35,47.35,Studio,2,,,,2,1,Master Project C,Project C1
+SIM-004358,12-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area C,Unit,Flat,1966402,130.22,130.22,2 B/R,2,,,,2,1,Master Project C,Project C1
+SIM-004359,22-08-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,2386319,151.66,151.66,3 B/R,2,,,,1,2,Master Project D,Project D3
+SIM-004360,15-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,1211977,68.6,68.6,1 B/R,1,,,,2,1,Master Project D,Project D2
+SIM-004361,10-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Villa,Villa,4517704,300.67,300.67,4 B/R,0,,,,1,1,Master Project D,Project D4
+SIM-004362,16-08-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,1252547,66.91,66.91,1 B/R,1,,,,1,1,Master Project D,Project D2
+SIM-004363,10-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,2047641,126.15,126.15,2 B/R,1,,,,1,2,Master Project D,Project D1
+SIM-004364,25-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,524862,28.55,28.55,Studio,1,,,,1,2,Master Project D,Project D3
+SIM-004365,05-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area D,Unit,Flat,814128,38.91,38.91,Studio,1,,,,2,1,Master Project D,Project D3
+SIM-004366,06-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Villa,Villa,2721997,202.33,202.33,3 B/R,0,,,,2,1,Master Project D,Project D1
+SIM-004367,03-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,1969041,115.62,115.62,2 B/R,1,,,,2,2,Master Project D,Project D1
+SIM-004368,28-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Villa,Villa,3432528,261.85,261.85,4 B/R,0,,,,1,1,Master Project D,Project D4
+SIM-004369,25-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area D,Unit,Flat,1054448,63.91,63.91,1 B/R,0,,,,2,1,Master Project D,Project D3
+SIM-004370,28-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,767039,37.56,37.56,Studio,1,,,,1,2,Master Project D,Project D1
+SIM-004371,31-08-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,1296291,71.39,71.39,1 B/R,1,,,,1,1,Master Project D,Project D4
+SIM-004372,23-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,1118131,61.17,61.17,1 B/R,1,,,,2,2,Master Project D,Project D1
+SIM-004373,06-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential, Area D ,Unit,Flat,748001,39.15,39.15,Studio,1,,,,1,2,Master Project D,Project D3
+SIM-004374,07-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,1176543,57.49,57.49,1 B/R,2,,,,2,1,Master Project D,Project D3
+SIM-004375,19-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,2590799,136.2,136.2,2 B/R,1,,,,2,2,Master Project D,Project D2
+SIM-004376,14-08-2026,Gifts,Grant,Off-Plan,Free Hold,Residential,Area D,Villa,Villa,3480001,276.03,276.03,4 B/R,2,,,,2,1,Master Project D,Project D3
+SIM-004377,14-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,1559785,76.29,76.29,1 B/R,2,,,,2,1,Master Project D,Project D4
+SIM-004378,28-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,1929236,129.68,129.68,3 B/R,2,,,,1,2,Master Project D,Project D1
+SIM-004379,15-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area D,Unit,Flat,1603405,101.6,101.6,2 B/R,2,,,,1,1,Master Project D,Project D2
+SIM-004380,21-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,2043839,110.59,110.59,2 B/R,2,,,,2,2,Master Project D,Project D1
+SIM-004381,13-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,2601234,132.56,132.56,2 B/R,0,,,,2,1,Master Project D,Project D3
+SIM-004382,15-08-2026,Sales,Sale,Off-Plan,Free Hold,Commercial,Area E,Unit,Office,1728093,102.29,102.29,,1,,,,1,1,Master Project E,Project E4
+SIM-004383,12-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1359523,93.62,93.62,2 B/R,0,,,,2,1,Master Project E,Project E3
+SIM-004384,28-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area E,Unit,Flat,1521133,104.39,104.39,2 B/R,0,,,,2,2,Master Project E,Project E2
+SIM-004385,30-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,2016740,141.91,141.91,3 B/R,2,,,,2,1,Master Project E,Project E2
+SIM-004386,08-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,995553,63.11,63.11,1 B/R,1,,,,1,2,Master Project E,Project E4
+SIM-004387,01-08-2026,Gifts,Grant,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,2005523,135.89,135.89,3 B/R,1,,,,2,1,Master Project E,Project E4
+SIM-004388,14-08-2026,Sales,Sale,Ready,Free Hold,Commercial,Area E,Unit,Office,1967091,117.15,117.15,,1,,,,2,2,Master Project E,Project E4
+SIM-004389,14-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1403221,76.53,76.53,1 B/R,1,,,,2,2,Master Project E,Project E1
+SIM-004390,15-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential, Area E ,Unit,Flat,1650351,96.52,96.52,2 B/R,2,,,,1,2,Master Project E,Project E4
+SIM-004391,22-08-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1975004,122.28,122.28,2 B/R,2,,,,1,2,Master Project E,Project E2
+SIM-004392,05-08-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1102512,65.47,65.47,1 B/R,0,,,,2,2,Master Project E,Project E1
+SIM-004393,07-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1352347,99.04,99.04,2 B/R,2,,,,1,2,Master Project E,Project E4
+SIM-004394,13-08-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area E,Unit,Flat,635998,35.64,35.64,Studio,0,,,,2,2,Master Project E,Project E2
+SIM-004395,10-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Villa,Villa,5284947,410.8,410.8,5 B/R,0,,,,1,2,Master Project E,Project E4
+SIM-004396,01-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1722947,117.66,117.66,2 B/R,2,,,,2,2,Master Project E,Project E2
+SIM-004397,07-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area E,Unit,Flat,751851,38.3,38.3,Studio,1,,,,1,2,Master Project E,Project E1
+SIM-004398,23-08-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area E,Villa,Villa,2792876,188.51,188.51,3 B/R,0,,,,1,2,Master Project E,Project E3
+SIM-004399,22-08-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area E,Unit,Flat,1899038,139.15,139.15,3 B/R,2,,,,2,1,Master Project E,Project E2
+SIM-004400,12-08-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1928021,116.81,116.81,2 B/R,2,,,,2,1,Master Project E,Project E2
+SIM-004401,29-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area E,Unit,Flat,1636927,109.47,109.47,2 B/R,1,,,,2,2,Master Project E,Project E1
+SIM-004402,29-08-2026,Gifts,Grant,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,662744,38.14,38.14,Studio,1,,,,2,1,Master Project E,Project E2
+SIM-004403,28-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,955580,67.0,67.0,1 B/R,0,,,,1,2,Master Project E,Project E4
+SIM-004404,07-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area E,Unit,Flat,579089,37.22,37.22,Studio,0,,,,1,2,Master Project E,Project E4
+SIM-004405,27-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1960546,127.33,127.33,3 B/R,2,,,,1,2,Master Project E,Project E3
+SIM-004406,25-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1337897,66.19,66.19,1 B/R,0,,,,1,2,Master Project E,Project E2
+SIM-004407,19-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,681355,47.11,47.11,Studio,2,,,,1,1,Master Project E,Project E2
+SIM-004408,19-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1495446,87.26,87.26,2 B/R,0,,,,1,1,Master Project E,Project E1
+SIM-004409,12-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1340051,96.52,96.52,2 B/R,2,,,,2,2,Master Project E,Project E4
+SIM-004410,01-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,2027704,109.64,109.64,2 B/R,0,,,,1,2,Master Project E,Project E1
+SIM-004411,20-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1305560,84.16,84.16,2 B/R,1,,,,1,1,Master Project E,Project E2
+SIM-004412,20-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1022204,59.73,59.73,1 B/R,2,,,,2,1,Master Project E,Project E2
+SIM-004413,01-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1182121,68.11,68.11,1 B/R,1,,,,2,2,Master Project E,Project E2
+SIM-004414,05-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,593633,37.85,37.85,Studio,0,,,,1,1,Master Project E,Project E3
+SIM-004415,11-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,2223685,156.61,156.61,3 B/R,0,,,,1,1,Master Project E,Project E1
+SIM-004416,07-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1545391,83.4,83.4,1 B/R,0,,,,1,1,Master Project E,Project E2
+SIM-004417,04-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1341349,94.89,94.89,2 B/R,0,,,,2,1,Master Project E,Project E4
+SIM-004418,31-08-2026,Gifts,Grant,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1220575,74.49,74.49,1 B/R,2,,,,2,1,Master Project E,Project E4
+SIM-004419,01-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area E,Unit,Flat,1386943,77.77,77.77,1 B/R,0,,,,2,1,Master Project E,Project E4
+SIM-004420,15-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,876044,63.38,63.38,1 B/R,2,,,,1,2,Master Project E,Project E1
+SIM-004421,30-08-2026,Sales,Sale,Ready,Free Hold,Residential,AREA F,Unit,Flat,1334980,104.09,104.09,2 B/R,2,,,,1,1,Master Project F,Project F4
+SIM-004422,22-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,1347021,113.68,113.68,2 B/R,1,,,,2,2,Master Project F,Project F2
+SIM-004423,23-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,893082,70.0,70.0,1 B/R,0,,,,2,1,Master Project F,Project F3
+SIM-004424,15-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,738969,43.63,43.63,Studio,0,,,,1,2,Master Project F,Project F1
+SIM-004425,29-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,1207122,109.0,109.0,2 B/R,1,,,,1,1,Master Project F,Project F1
+SIM-004426,25-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,1092831,93.18,93.18,2 B/R,1,,,,2,1,Master Project F,Project F3
+SIM-004427,17-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,3800751,355.57,355.57,4 B/R,0,,,,2,1,Master Project F,Project F2
+SIM-004428,03-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,1429194,114.18,114.18,2 B/R,1,,,,2,1,Master Project F,Project F2
+SIM-004429,30-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,2474826,230.67,230.67,3 B/R,0,,,,1,2,Master Project F,Project F4
+SIM-004430,06-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,1215636,84.56,84.56,1 B/R,2,,,,1,2,Master Project F,Project F2
+SIM-004431,19-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,2465617,199.82,199.82,3 B/R,2,,,,2,1,Master Project F,Project F4
+SIM-004432,19-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,868854,71.67,71.67,1 B/R,1,,,,1,2,Master Project F,Project F2
+SIM-004433,08-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,818379,60.92,60.92,1 B/R,0,,,,2,2,Master Project F,Project F2
+SIM-004434,21-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,2409450,221.98,221.98,3 B/R,1,,,,1,2,Master Project F,Project F1
+SIM-004435,15-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Villa,Villa,2353274,227.9,227.9,3 B/R,1,,,,2,2,Master Project F,Project F2
+SIM-004436,07-08-2026,Gifts,Grant,Ready,Free Hold,Residential,Area F,Villa,Villa,2340130,207.66,207.66,3 B/R,2,,,,1,1,Master Project F,Project F1
+SIM-004437,30-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,1190651,94.48,94.48,2 B/R,2,,,,2,1,Master Project F,Project F4
+SIM-004438,04-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,982177,90.12,90.12,2 B/R,2,,,,2,1,Master Project F,Project F4
+SIM-004439,31-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,924695,66.67,66.67,1 B/R,2,,,,1,1,Master Project F,Project F4
+SIM-004440,14-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Villa,Villa,3274305,327.01,327.01,5 B/R,0,,,,2,2,Master Project F,Project F3
+SIM-004441,26-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,4396066,370.27,370.27,5 B/R,1,,,,1,2,Master Project F,Project F1
+SIM-004442,20-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,986143,80.94,80.94,2 B/R,2,,,,1,2,Master Project F,Project F2
+SIM-004443,22-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,2350960,249.84,249.84,4 B/R,1,,,,2,2,Master Project F,Project F4
+SIM-004444,19-08-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,2178386,148.64,148.64,3 B/R,2,,,,2,1,Master Project F,Project F1
+SIM-004445,21-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,2123409,142.41,142.41,2 B/R,1,,,,1,2,Master Project F,Project F2
+SIM-004446,15-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Villa,Villa,1837467,154.68,154.68,3 B/R,1,,,,2,1,Master Project F,Project F4
+SIM-004447,27-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,AREA F,Villa,Villa,2092117,200.39,200.39,3 B/R,1,,,,2,2,Master Project F,Project F2
+SIM-004448,17-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,1890203,106.5,106.5,2 B/R,1,,,,1,2,Master Project G,Project G3
+SIM-004449,01-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,1357915,62.1,62.1,1 B/R,2,,,,1,2,Master Project G,Project G4
+SIM-004450,21-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Villa,Villa,3067650,187.94,187.94,3 B/R,2,,,,2,1,Master Project G,Project G4
+SIM-004451,26-08-2026,Gifts,Grant,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,1610796,75.48,75.48,1 B/R,1,,,,2,1,Master Project G,Project G4
+SIM-004452,23-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Villa,Villa,3959356,211.57,211.57,3 B/R,2,,,,2,2,Master Project G,Project G3
+SIM-004453,26-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Unit,Flat,929797,49.53,49.53,Studio,0,,,,1,2,Master Project G,Project G1
+SIM-004454,12-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,1918184,76.37,76.37,1 B/R,2,,,,1,2,Master Project G,Project G4
+SIM-004455,22-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Villa,Villa,4361234,258.35,258.35,4 B/R,2,,,,1,1,Master Project G,Project G2
+SIM-004456,19-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Villa,Villa,2879380,182.6,182.6,3 B/R,2,,,,2,1,Master Project G,Project G3
+SIM-004457,07-08-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area G,Unit,Flat,941232,39.75,39.75,Studio,2,,,,1,1,Master Project G,Project G2
+SIM-004458,25-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Unit,Flat,2297738,169.62,169.62,3 B/R,2,,,,2,1,Master Project G,Project G3
+SIM-004459,05-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Unit,Flat,2389663,123.94,123.94,2 B/R,1,,,,2,2,Master Project G,Project G4
+SIM-004460,21-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,906626,44.16,44.16,Studio,0,,,,2,2,Master Project G,Project G3
+SIM-004461,19-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,2282844,121.15,121.15,2 B/R,0,,,,2,1,Master Project G,Project G1
+SIM-004462,14-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,2177557,104.75,104.75,2 B/R,1,,,,1,2,Master Project G,Project G2
+SIM-004463,29-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Villa,Villa,6035374,426.54,426.54,5 B/R,1,,,,1,1,Master Project G,Project G1
+SIM-004464,17-08-2026,Gifts,Grant,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,2328184,124.23,124.23,2 B/R,1,,,,2,1,Master Project G,Project G4
+SIM-004465,09-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Unit,Flat,949861,43.47,43.47,Studio,1,,,,1,1,Master Project G,Project G3
+SIM-004466,17-08-2026,Sales,Sale,Off-Plan,Free Hold,Commercial, Area G ,Unit,Office,3350226,142.85,142.85,,1,,,,1,1,Master Project G,Project G4
+SIM-004467,19-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Villa,Villa,5372727,349.58,349.58,4 B/R,1,,,,2,2,Master Project G,Project G3
+SIM-004468,16-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,AREA G,Unit,Flat,2567657,122.4,122.4,2 B/R,2,,,,2,2,Master Project G,Project G4
+SIM-004469,18-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,822015,76.26,76.26,1 B/R,2,,,,1,1,Master Project H,Project H1
+SIM-004470,28-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1111552,115.91,115.91,2 B/R,2,,,,1,2,Master Project H,Project H4
+SIM-004471,25-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,678337,41.88,41.88,Studio,2,,,,1,1,Master Project H,Project H3
+SIM-004472,31-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1004480,85.81,85.81,2 B/R,2,,,,2,2,Master Project H,Project H3
+SIM-004473,01-08-2026,Sales,Sale,Off-Plan,Free Hold,Commercial,Area H,Unit,Office,1236740,140.98,140.98,,0,,,,2,2,Master Project H,Project H1
+SIM-004474,16-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Villa,Villa,1768016,204.26,204.26,3 B/R,0,,,,1,2,Master Project H,Project H1
+SIM-004475,23-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,1141626,108.04,108.04,2 B/R,1,,,,2,1,Master Project H,Project H4
+SIM-004476,27-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,411588,37.03,37.03,Studio,2,,,,1,1,Master Project H,Project H1
+SIM-004477,10-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,731651,69.43,69.43,1 B/R,2,,,,2,1,Master Project H,Project H3
+SIM-004478,25-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1073532,103.16,103.16,2 B/R,1,,,,2,2,Master Project H,Project H4
+SIM-004479,14-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,781422,77.41,77.41,1 B/R,0,,,,2,2,Master Project H,Project H1
+SIM-004480,22-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,461627,41.77,41.77,Studio,1,,,,1,1,Master Project H,Project H1
+SIM-004481,25-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,814031,69.29,69.29,1 B/R,0,,,,1,1,Master Project H,Project H2
+SIM-004482,09-08-2026,Sales,Sale,Ready,Free Hold,Residential,AREA H,Unit,Flat,1459879,152.7,152.7,3 B/R,0,,,,1,2,Master Project H,Project H1
+SIM-004483,06-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Villa,Villa,2305591,234.44,234.44,3 B/R,0,,,,2,2,Master Project H,Project H4
+SIM-004484,06-08-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area H,Unit,Flat,1037608,118.48,118.48,2 B/R,0,,,,1,2,Master Project H,Project H1
+SIM-004485,31-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,520761,41.68,41.68,Studio,2,,,,1,1,Master Project H,Project H3
+SIM-004486,10-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,1021453,85.32,85.32,2 B/R,0,,,,2,2,Master Project H,Project H2
+SIM-004487,06-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1423262,127.97,127.97,3 B/R,2,,,,2,1,Master Project H,Project H4
+SIM-004488,03-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,570646,60.95,60.95,1 B/R,2,,,,1,2,Master Project H,Project H2
+SIM-004489,12-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,685606,46.32,46.32,Studio,1,,,,2,2,Master Project H,Project H4
+SIM-004490,05-08-2026,Gifts,Grant,Ready,Free Hold,Residential,Area H,Unit,Flat,584210,46.14,46.14,Studio,0,,,,1,2,Master Project H,Project H2
+SIM-004491,27-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1490264,120.49,120.49,2 B/R,2,,,,1,1,Master Project H,Project H1
+SIM-004492,17-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,555402,41.7,41.7,Studio,0,,,,2,1,Master Project H,Project H4
+SIM-004493,13-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1284691,129.62,129.62,2 B/R,2,,,,2,2,Master Project H,Project H3
+SIM-004494,11-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1052680,85.16,85.16,1 B/R,0,,,,2,2,Master Project H,Project H1
+SIM-004495,31-08-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area H,Unit,Flat,1174744,121.87,121.87,2 B/R,2,,,,1,1,Master Project H,Project H1
+SIM-004496,22-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,792880,72.14,72.14,1 B/R,1,,,,1,2,Master Project H,Project H4
+SIM-004497,05-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1215381,124.6,124.6,2 B/R,0,,,,1,1,Master Project H,Project H3
+SIM-004498,15-08-2026,Sales,Sale,Ready,Free Hold,Commercial,Area H,Unit,Office,1531776,157.54,157.54,,1,,,,2,1,Master Project H,Project H1
+SIM-004499,08-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,1238189,110.4,110.4,2 B/R,0,,,,2,1,Master Project H,Project H4
+SIM-004500,20-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,662697,65.44,65.44,1 B/R,0,,,,2,2,Master Project H,Project H3
+SIM-004501,26-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,622932,55.4,55.4,1 B/R,0,,,,2,1,Master Project H,Project H1
+SIM-004502,15-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,1145095,93.03,93.03,1 B/R,1,,,,1,2,Master Project H,Project H4
+SIM-004503,03-08-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area H,Villa,Villa,1632788,188.43,188.43,3 B/R,2,,,,1,1,Master Project H,Project H2
+SIM-004504,27-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,605626,55.94,55.94,1 B/R,2,,,,2,1,Master Project H,Project H2
+SIM-004505,27-08-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area I,Unit,Flat,2048809,74.2,74.2,1 B/R,2,,,,1,2,Master Project I,Project I1
+SIM-004506,28-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area I,Unit,Flat,1778047,63.89,63.89,1 B/R,2,,,,1,1,Master Project I,Project I4
+SIM-004507,12-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area I,Unit,Flat,1185775,37.27,37.27,Studio,1,,,,1,2,Master Project I,Project I3
+SIM-004508,27-08-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area I,Unit,Flat,1749037,78.56,78.56,1 B/R,1,,,,2,1,Master Project I,Project I4
+SIM-004509,09-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area I,Unit,Flat,2346626,89.79,89.79,2 B/R,2,,,,2,1,Master Project I,Project I4
+SIM-004510,21-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area I,Unit,Flat,2640606,90.91,90.91,2 B/R,1,,,,1,2,Master Project I,Project I4
+SIM-004511,28-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area I,Unit,Flat,4395641,176.03,176.03,3 B/R,2,,,,2,2,Master Project I,Project I1
+SIM-004512,04-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area I,Unit,Flat,2415666,105.75,105.75,2 B/R,2,,,,1,1,Master Project I,Project I4
+SIM-004513,30-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area I,Unit,Flat,1986632,74.06,74.06,1 B/R,0,,,,1,2,Master Project I,Project I3
+SIM-004514,09-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area I,Unit,Flat,712519,32.1,32.1,Studio,0,,,,1,2,Master Project I,Project I4
+SIM-004515,30-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area I,Unit,Flat,4463272,180.09,180.09,3 B/R,2,,,,1,1,Master Project I,Project I2
+SIM-004516,03-08-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area I,Unit,Flat,1919100,64.63,64.63,1 B/R,2,,,,1,1,Master Project I,Project I2
+SIM-004517,21-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area I,Unit,Flat,2471382,110.79,110.79,2 B/R,0,,,,1,2,Master Project I,Project I4
+SIM-004518,24-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area I,Unit,Flat,1543970,64.23,64.23,1 B/R,0,,,,2,2,Master Project I,Project I2
+SIM-004519,12-08-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1126007,83.71,83.71,2 B/R,2,,,,1,1,Master Project J,Project J4
+SIM-004520,18-08-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area J,Unit,Flat,833728,64.28,64.28,1 B/R,0,,,,1,2,Master Project J,Project J4
+SIM-004521,13-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Villa,Villa,2141605,235.87,235.87,3 B/R,0,,,,1,2,Master Project J,Project J2
+SIM-004522,14-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Villa,Villa,2113475,218.79,218.79,3 B/R,2,,,,2,2,Master Project J,Project J3
+SIM-004523,05-08-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,966619,63.63,63.63,1 B/R,2,,,,2,1,Master Project J,Project J1
+SIM-004524,05-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Unit,Flat,1597702,129.34,129.34,2 B/R,0,,,,1,2,Master Project J,Project J4
+SIM-004525,19-08-2026,Sales,Sale,Ready,Free Hold,Residential, Area J ,Villa,Villa,2941913,340.6,340.6,4 B/R,2,,,,2,1,Master Project J,Project J3
+SIM-004526,09-08-2026,Sales,Sale,Off-Plan,Free Hold,Commercial,Area J,Unit,Office,831912,70.07,70.07,,1,,,,1,2,Master Project J,Project J4
+SIM-004527,02-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1783414,144.35,144.35,3 B/R,2,,,,1,1,Master Project J,Project J3
+SIM-004528,11-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Villa,Villa,3124544,292.04,292.04,4 B/R,2,,,,2,2,Master Project J,Project J1
+SIM-004529,20-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,865233,64.85,64.85,1 B/R,1,,,,2,2,Master Project J,Project J2
+SIM-004530,27-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1279724,105.24,105.24,2 B/R,0,,,,2,1,Master Project J,Project J4
+SIM-004531,16-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Unit,Flat,919333,67.31,67.31,1 B/R,0,,,,2,2,Master Project J,Project J3
+SIM-004532,06-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,459024,35.19,35.19,Studio,0,,,,2,2,Master Project J,Project J2
+SIM-004533,29-08-2026,Sales,Sale,Off-Plan,Free Hold,Commercial,Area J,Unit,Office,2086752,131.74,131.74,,1,,,,1,2,Master Project J,Project J1
+SIM-004534,18-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1641630,123.12,123.12,2 B/R,1,,,,2,1,Master Project J,Project J4
+SIM-004535,05-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Unit,Flat,575652,36.95,36.95,Studio,1,,,,1,1,Master Project J,Project J1
+SIM-004536,28-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,818772,57.87,57.87,1 B/R,2,,,,2,2,Master Project J,Project J3
+SIM-004537,25-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,854135,63.73,63.73,1 B/R,1,,,,1,1,Master Project J,Project J1
+SIM-004538,23-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Unit,Flat,1391355,103.61,103.61,2 B/R,1,,,,2,2,Master Project J,Project J3
+SIM-004539,16-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential, Area J ,Villa,Villa,2053608,209.31,209.31,3 B/R,2,,,,1,2,Master Project J,Project J4
+SIM-004540,01-08-2026,Sales,Sale,Off-Plan,Free Hold,Commercial,Area J,Unit,Office,642527,41.43,41.43,,2,,,,1,2,Master Project J,Project J3
+SIM-004541,05-08-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1607762,122.58,122.58,2 B/R,0,,,,2,1,Master Project J,Project J1
+SIM-004542,05-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Unit,Flat,731192,63.41,63.41,1 B/R,1,,,,2,2,Master Project J,Project J3
+SIM-004543,11-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,793461,61.68,61.68,1 B/R,2,,,,2,1,Master Project J,Project J2
+SIM-004544,28-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1535440,115.77,115.77,2 B/R,0,,,,1,1,Master Project J,Project J3
+SIM-004545,18-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Villa,Villa,1952506,176.63,176.63,3 B/R,0,,,,2,1,Master Project J,Project J1
+SIM-004546,17-08-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Unit,Flat,1793076,142.53,142.53,2 B/R,0,,,,1,1,Master Project J,Project J4
+SIM-004547,31-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1059361,77.22,77.22,1 B/R,0,,,,2,1,Master Project J,Project J4
+SIM-004548,10-08-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1201199,109.7,109.7,2 B/R,0,,,,1,1,Master Project J,Project J1
+SIM-004549,09-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,1021916,93.41,93.41,2 B/R,0,,,,2,1,Master Project A,Project A2
+SIM-004550,10-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,1026463,76.36,76.36,1 B/R,0,,,,1,1,Master Project A,Project A3
+SIM-004551,02-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Villa,Villa,2491766,304.87,304.87,4 B/R,2,,,,1,1,Master Project A,Project A2
+SIM-004552,16-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,641480,41.05,41.05,Studio,2,,,,1,1,Master Project A,Project A3
+SIM-004553,13-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Unit,Flat,954433,74.55,74.55,1 B/R,2,,,,1,1,Master Project A,Project A3
+SIM-004554,09-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,787713,76.71,76.71,1 B/R,0,,,,1,1,Master Project A,Project A3
+SIM-004555,13-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Unit,Flat,858528,88.25,88.25,2 B/R,1,,,,1,2,Master Project A,Project A2
+SIM-004556,07-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Unit,Flat,516686,41.69,41.69,Studio,0,,,,1,2,Master Project A,Project A1
+SIM-004557,14-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,888551,71.93,71.93,1 B/R,2,,,,1,1,Master Project A,Project A2
+SIM-004558,05-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Unit,Flat,807281,83.84,83.84,1 B/R,1,,,,2,2,Master Project A,Project A3
+SIM-004559,06-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,2193521,182.05,182.05,3 B/R,2,,,,1,2,Master Project A,Project A1
+SIM-004560,27-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,844851,88.07,88.07,1 B/R,0,,,,2,1,Master Project A,Project A2
+SIM-004561,28-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Unit,Flat,1572265,174.48,174.48,3 B/R,2,,,,2,2,Master Project A,Project A3
+SIM-004562,14-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Unit,Flat,1278650,123.23,123.23,2 B/R,2,,,,2,2,Master Project A,Project A2
+SIM-004563,20-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,1554976,123.44,123.44,2 B/R,2,,,,1,2,Master Project A,Project A1
+SIM-004564,13-09-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,1041670,82.21,82.21,1 B/R,1,,,,2,1,Master Project A,Project A2
+SIM-004565,18-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Unit,Flat,806476,64.89,64.89,1 B/R,0,,,,1,1,Master Project A,Project A1
+SIM-004566,04-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,1261512,128.45,128.45,3 B/R,2,,,,2,2,Master Project A,Project A1
+SIM-004567,21-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Unit,Flat,1968042,186.25,186.25,3 B/R,0,,,,1,2,Master Project A,Project A2
+SIM-004568,11-09-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area A,Unit,Flat,624335,63.51,63.51,1 B/R,0,,,,1,2,Master Project A,Project A3
+SIM-004569,29-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Unit,Flat,1339576,113.4,113.4,2 B/R,1,,,,2,2,Master Project A,Project A2
+SIM-004570,03-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,696102,63.5,63.5,1 B/R,1,,,,2,1,Master Project A,Project A3
+SIM-004571,06-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,954404,74.67,74.67,1 B/R,1,,,,1,2,Master Project A,Project A3
+SIM-004572,07-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,935282,66.41,66.41,1 B/R,1,,,,1,2,Master Project A,Project A1
+SIM-004573,12-09-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,733447,62.55,62.55,1 B/R,2,,,,2,1,Master Project A,Project A3
+SIM-004574,17-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,642620,45.75,45.75,Studio,0,,,,2,1,Master Project A,Project A2
+SIM-004575,15-09-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area A,Villa,Villa,3174180,293.45,293.45,4 B/R,0,,,,2,1,Master Project A,Project A4
+SIM-004576,18-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,775828,62.05,62.05,1 B/R,2,,,,2,2,Master Project A,Project A3
+SIM-004577,27-09-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area A,Unit,Flat,1281914,142.43,142.43,3 B/R,0,,,,2,1,Master Project A,Project A1
+SIM-004578,11-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,2014181,170.53,170.53,3 B/R,1,,,,1,1,Master Project A,Project A1
+SIM-004579,21-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,1404898,143.6,143.6,3 B/R,1,,,,1,2,Master Project A,Project A3
+SIM-004580,24-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,1261874,100.44,100.44,2 B/R,0,,,,1,1,Master Project A,Project A4
+SIM-004581,28-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,1036998,74.82,74.82,1 B/R,2,,,,2,2,Master Project A,Project A3
+SIM-004582,09-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Villa,Villa,2534622,276.59,276.59,4 B/R,2,,,,1,1,Master Project A,Project A1
+SIM-004583,07-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area B,Unit,Flat,1937686,64.39,64.39,1 B/R,2,,,,1,1,Master Project B,Project B2
+SIM-004584,28-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area B,Unit,Flat,1741479,84.75,84.75,2 B/R,0,,,,1,1,Master Project B,Project B4
+SIM-004585,10-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area B,Unit,Flat,1370418,56.28,56.28,1 B/R,2,,,,2,2,Master Project B,Project B3
+SIM-004586,09-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area B,Unit,Flat,1215330,45.03,45.03,Studio,0,,,,2,1,Master Project B,Project B2
+SIM-004587,03-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area B,Villa,Villa,4241715,246.27,246.27,4 B/R,2,,,,2,1,Master Project B,Project B1
+SIM-004588,19-09-2026,Gifts,Grant,Ready,Free Hold,Residential,Area B,Unit,Flat,2438567,127.87,127.87,2 B/R,0,,,,1,1,Master Project B,Project B2
+SIM-004589,05-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area B,Unit,Flat,2854146,129.23,129.23,3 B/R,0,,,,1,2,Master Project B,Project B4
+SIM-004590,30-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area B,Unit,Flat,2931714,159.96,159.96,3 B/R,0,,,,2,2,Master Project B,Project B4
+SIM-004591,10-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area C,Villa,Villa,3224416,254.38,254.38,4 B/R,2,,,,1,1,Master Project C,Project C1
+SIM-004592,01-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area C,Villa,Villa,3951605,279.15,279.15,4 B/R,0,,,,2,2,Master Project C,Project C2
+SIM-004593,08-09-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area C,Unit,Flat,1292631,81.4,81.4,1 B/R,2,,,,2,1,Master Project C,Project C1
+SIM-004594,09-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area C,Unit,Flat,2543669,154.13,154.13,3 B/R,0,,,,2,1,Master Project C,Project C1
+SIM-004595,07-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,1560491,89.43,89.43,2 B/R,1,,,,1,1,Master Project D,Project D3
+SIM-004596,14-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,1725008,106.44,106.44,2 B/R,1,,,,2,2,Master Project D,Project D1
+SIM-004597,18-09-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,2019542,117.59,117.59,2 B/R,0,,,,2,1,Master Project D,Project D3
+SIM-004598,10-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,931618,52.5,52.5,1 B/R,2,,,,1,2,Master Project D,Project D3
+SIM-004599,22-09-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area D,Villa,Villa,5813629,481.83,481.83,5 B/R,2,,,,1,2,Master Project D,Project D3
+SIM-004600,09-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area D,Unit,Flat,1304913,70.07,70.07,1 B/R,0,,,,2,2,Master Project D,Project D1
+SIM-004601,26-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,1503450,102.82,102.82,2 B/R,1,,,,2,1,Master Project D,Project D4
+SIM-004602,23-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area D,Unit,Flat,1892566,117.25,117.25,2 B/R,0,,,,2,2,Master Project D,Project D3
+SIM-004603,24-09-2026,Gifts,Grant,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,2795767,170.93,170.93,3 B/R,0,,,,2,2,Master Project D,Project D4
+SIM-004604,19-09-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area D,Villa,Villa,2364867,172.0,172.0,3 B/R,0,,,,1,2,Master Project D,Project D1
+SIM-004605,24-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,2444025,162.22,162.22,3 B/R,2,,,,2,1,Master Project D,Project D1
+SIM-004606,25-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,1054149,64.34,64.34,1 B/R,2,,,,1,2,Master Project D,Project D1
+SIM-004607,04-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,1793285,100.35,100.35,2 B/R,1,,,,1,2,Master Project D,Project D3
+SIM-004608,02-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,2223498,107.69,107.69,1 B/R,0,,,,2,2,Master Project D,Project D3
+SIM-004609,11-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area D,Unit,Flat,1027334,60.99,60.99,1 B/R,0,,,,2,2,Master Project D,Project D2
+SIM-004610,11-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area D,Villa,Villa,3036101,301.18,301.18,4 B/R,2,,,,1,1,Master Project D,Project D1
+SIM-004611,03-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential, Area D ,Unit,Flat,2527225,129.31,129.31,2 B/R,0,,,,2,1,Master Project D,Project D1
+SIM-004612,17-09-2026,Gifts,Grant,Ready,Free Hold,Residential,Area D,Unit,Flat,1946538,102.28,102.28,2 B/R,2,,,,2,1,Master Project D,Project D4
+SIM-004613,24-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area D,Villa,Villa,2594507,195.46,195.46,3 B/R,0,,,,1,2,Master Project D,Project D2
+SIM-004614,26-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,953725,43.9,43.9,Studio,1,,,,2,2,Master Project D,Project D2
+SIM-004615,27-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area E,Unit,Flat,1763014,119.83,119.83,2 B/R,0,,,,1,1,Master Project E,Project E1
+SIM-004616,25-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,AREA E,Unit,Flat,1782021,120.91,120.91,2 B/R,2,,,,1,2,Master Project E,Project E2
+SIM-004617,27-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1121343,59.29,59.29,1 B/R,0,,,,1,2,Master Project E,Project E1
+SIM-004618,05-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area E,Unit,Flat,1187276,90.29,90.29,2 B/R,0,,,,2,1,Master Project E,Project E3
+SIM-004619,23-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1426711,100.52,100.52,2 B/R,0,,,,1,1,Master Project E,Project E2
+SIM-004620,06-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area E,Unit,Flat,1516568,142.38,142.38,3 B/R,0,,,,1,2,Master Project E,Project E1
+SIM-004621,23-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,2561952,167.69,167.69,3 B/R,1,,,,2,1,Master Project E,Project E3
+SIM-004622,20-09-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,618487,31.01,31.01,Studio,2,,,,2,2,Master Project E,Project E3
+SIM-004623,22-09-2026,Sales,Sale,Off-Plan,Free Hold,Commercial,Area E,Unit,Office,2067934,161.07,161.07,,0,,,,1,2,Master Project E,Project E3
+SIM-004624,25-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1735203,83.0,83.0,1 B/R,0,,,,2,1,Master Project E,Project E2
+SIM-004625,04-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1271147,67.04,67.04,1 B/R,1,,,,2,2,Master Project E,Project E1
+SIM-004626,28-09-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1136681,66.1,66.1,1 B/R,2,,,,2,1,Master Project E,Project E3
+SIM-004627,19-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1706550,107.92,107.92,2 B/R,2,,,,2,1,Master Project E,Project E3
+SIM-004628,09-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area E,Unit,Flat,596475,34.92,34.92,Studio,0,,,,2,2,Master Project E,Project E4
+SIM-004629,08-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area E,Unit,Flat,1321934,77.13,77.13,1 B/R,2,,,,2,1,Master Project E,Project E1
+SIM-004630,29-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,955018,58.07,58.07,1 B/R,1,,,,1,1,Master Project E,Project E4
+SIM-004631,14-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,871975,61.23,61.23,1 B/R,0,,,,2,2,Master Project E,Project E2
+SIM-004632,17-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,2533409,166.92,166.92,3 B/R,2,,,,1,1,Master Project E,Project E1
+SIM-004633,05-09-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential, Area E ,Unit,Flat,721567,48.46,48.46,1 B/R,1,,,,2,2,Master Project E,Project E2
+SIM-004634,01-09-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,573129,33.9,33.9,Studio,0,,,,2,1,Master Project E,Project E3
+SIM-004635,09-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1181073,75.23,75.23,1 B/R,2,,,,1,2,Master Project E,Project E4
+SIM-004636,06-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,534415,33.9,33.9,Studio,2,,,,1,1,Master Project E,Project E2
+SIM-004637,23-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1972200,107.77,107.77,2 B/R,1,,,,2,2,Master Project E,Project E2
+SIM-004638,26-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1638113,145.08,145.08,3 B/R,0,,,,1,1,Master Project E,Project E4
+SIM-004639,02-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area E,Unit,Flat,2203917,134.14,134.14,2 B/R,0,,,,2,2,Master Project E,Project E1
+SIM-004640,22-09-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1637847,93.58,93.58,2 B/R,1,,,,1,1,Master Project E,Project E1
+SIM-004641,15-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,733062,44.4,44.4,Studio,2,,,,2,2,Master Project E,Project E3
+SIM-004642,07-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,2145649,164.01,164.01,3 B/R,2,,,,1,2,Master Project E,Project E2
+SIM-004643,01-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1331676,92.44,92.44,2 B/R,0,,,,1,2,Master Project E,Project E3
+SIM-004644,01-09-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,2768956,180.34,180.34,3 B/R,0,,,,1,2,Master Project E,Project E4
+SIM-004645,21-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1870039,122.61,122.61,2 B/R,1,,,,1,2,Master Project E,Project E3
+SIM-004646,02-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,2177723,127.1,127.1,2 B/R,0,,,,1,1,Master Project E,Project E2
+SIM-004647,28-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area E,Unit,Flat,1759555,123.6,123.6,2 B/R,1,,,,2,1,Master Project E,Project E1
+SIM-004648,16-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,851054,55.2,55.2,1 B/R,0,,,,2,1,Master Project E,Project E3
+SIM-004649,19-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,727732,42.7,42.7,Studio,2,,,,1,1,Master Project E,Project E1
+SIM-004650,26-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1228196,73.04,73.04,1 B/R,1,,,,2,2,Master Project E,Project E3
+SIM-004651,01-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area E,Unit,Flat,1594828,112.31,112.31,2 B/R,0,,,,2,1,Master Project E,Project E2
+SIM-004652,15-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,748666,42.33,42.33,Studio,2,,,,1,2,Master Project E,Project E1
+SIM-004653,17-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,684216,37.54,37.54,Studio,2,,,,1,2,Master Project E,Project E1
+SIM-004654,14-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,2307924,154.82,154.82,3 B/R,0,,,,1,2,Master Project E,Project E1
+SIM-004655,26-09-2026,Gifts,Grant,Ready,Free Hold,Residential,Area E,Unit,Flat,721663,57.33,57.33,1 B/R,0,,,,2,1,Master Project E,Project E1
+SIM-004656,02-09-2026,Gifts,Grant,Ready,Free Hold,Residential,Area E,Unit,Flat,1112636,75.81,75.81,1 B/R,0,,,,2,2,Master Project E,Project E2
+SIM-004657,13-09-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,790892,37.67,37.67,Studio,2,,,,2,1,Master Project E,Project E1
+SIM-004658,07-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential, Area E ,Villa,Villa,4569729,392.08,392.08,5 B/R,1,,,,1,1,Master Project E,Project E3
+SIM-004659,07-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,2134930,219.97,219.97,3 B/R,1,,,,2,2,Master Project F,Project F1
+SIM-004660,27-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,1457245,106.33,106.33,2 B/R,2,,,,1,1,Master Project F,Project F4
+SIM-004661,17-09-2026,Sales,Sale,Ready,Free Hold,Commercial,Area F,Villa,Office,2678897,317.51,317.51,,1,,,,2,1,Master Project F,Project F1
+SIM-004662,09-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,777548,60.74,60.74,1 B/R,1,,,,1,1,Master Project F,Project F4
+SIM-004663,19-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,3004962,256.83,256.83,4 B/R,2,,,,2,2,Master Project F,Project F3
+SIM-004664,23-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Villa,Villa,3563569,316.53,316.53,4 B/R,2,,,,1,2,Master Project F,Project F2
+SIM-004665,19-09-2026,Gifts,Grant,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,1267588,75.91,75.91,1 B/R,2,,,,1,2,Master Project F,Project F3
+SIM-004666,01-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,1781018,125.12,125.12,2 B/R,1,,,,1,2,Master Project F,Project F1
+SIM-004667,30-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Villa,Villa,1884707,204.19,204.19,3 B/R,2,,,,1,1,Master Project F,Project F4
+SIM-004668,11-09-2026,Gifts,Grant,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,2838141,223.23,223.23,3 B/R,2,,,,2,1,Master Project F,Project F1
+SIM-004669,02-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,2759996,253.57,253.57,4 B/R,2,,,,1,2,Master Project F,Project F1
+SIM-004670,28-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Villa,Villa,3373593,299.52,299.52,4 B/R,0,,,,2,1,Master Project F,Project F4
+SIM-004671,16-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Villa,Villa,3576043,360.83,360.83,5 B/R,1,,,,1,2,Master Project F,Project F3
+SIM-004672,02-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,4816089,429.55,429.55,4 B/R,1,,,,2,2,Master Project F,Project F1
+SIM-004673,18-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,945892,70.8,70.8,1 B/R,0,,,,2,2,Master Project F,Project F1
+SIM-004674,25-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,495638,41.13,41.13,Studio,0,,,,1,2,Master Project F,Project F3
+SIM-004675,13-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,632129,40.26,40.26,Studio,2,,,,1,2,Master Project F,Project F2
+SIM-004676,15-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,1740026,109.16,109.16,2 B/R,1,,,,1,1,Master Project F,Project F2
+SIM-004677,20-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,1582628,120.83,120.83,2 B/R,1,,,,2,1,Master Project F,Project F4
+SIM-004678,20-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,920866,71.57,71.57,1 B/R,0,,,,1,2,Master Project F,Project F1
+SIM-004679,23-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,1185436,66.49,66.49,1 B/R,2,,,,1,1,Master Project F,Project F4
+SIM-004680,06-09-2026,Sales,Sale,Off-Plan,Free Hold,Commercial,Area F,Unit,Office,1099803,69.85,69.85,,2,,,,2,1,Master Project F,Project F1
+SIM-004681,08-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,4271615,384.88,384.88,5 B/R,1,,,,1,2,Master Project F,Project F1
+SIM-004682,28-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,526050,35.42,35.42,Studio,2,,,,2,2,Master Project F,Project F1
+SIM-004683,23-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,1349201,83.1,83.1,1 B/R,2,,,,1,1,Master Project F,Project F3
+SIM-004684,16-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,3967083,315.51,315.51,4 B/R,1,,,,1,2,Master Project F,Project F1
+SIM-004685,15-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,898693,67.62,67.62,1 B/R,1,,,,1,2,Master Project F,Project F3
+SIM-004686,10-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Villa,Villa,3597517,333.3,333.3,4 B/R,1,,,,2,2,Master Project F,Project F1
+SIM-004687,29-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Villa,Villa,2621035,245.14,245.14,4 B/R,2,,,,1,1,Master Project F,Project F2
+SIM-004688,09-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,2416222,201.32,201.32,3 B/R,1,,,,2,1,Master Project F,Project F2
+SIM-004689,29-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,1157107,73.25,73.25,1 B/R,2,,,,1,2,Master Project F,Project F1
+SIM-004690,20-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,2448550,196.53,196.53,3 B/R,1,,,,1,1,Master Project F,Project F4
+SIM-004691,27-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Villa,Villa,2359485,262.81,262.81,4 B/R,1,,,,2,2,Master Project F,Project F2
+SIM-004692,19-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,2253724,208.53,208.53,3 B/R,1,,,,1,1,Master Project F,Project F1
+SIM-004693,25-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Villa,Villa,3209918,304.25,304.25,4 B/R,1,,,,2,1,Master Project F,Project F4
+SIM-004694,06-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,2195893,184.26,184.26,3 B/R,2,,,,2,1,Master Project F,Project F4
+SIM-004695,24-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Unit,Flat,1889957,97.43,97.43,2 B/R,0,,,,1,1,Master Project G,Project G2
+SIM-004696,06-09-2026,Gifts,Grant,Off-Plan,Free Hold,Residential,Area G,Villa,Villa,6009012,335.59,335.59,4 B/R,1,,,,2,2,Master Project G,Project G4
+SIM-004697,23-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Unit,Flat,835874,38.4,38.4,Studio,1,,,,2,1,Master Project G,Project G2
+SIM-004698,20-09-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area G,Unit,Flat,882656,38.53,38.53,Studio,0,,,,2,2,Master Project G,Project G3
+SIM-004699,07-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,994085,36.43,36.43,Studio,0,,,,1,1,Master Project G,Project G3
+SIM-004700,26-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Villa,Villa,2307498,143.53,143.53,3 B/R,0,,,,1,2,Master Project G,Project G2
+SIM-004701,04-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,1035390,46.21,46.21,Studio,0,,,,1,2,Master Project G,Project G2
+SIM-004702,16-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,2724967,121.04,121.04,2 B/R,2,,,,1,2,Master Project G,Project G4
+SIM-004703,25-09-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Commercial,Area G,Unit,Office,1059598,55.23,55.23,,1,,,,2,2,Master Project G,Project G3
+SIM-004704,30-09-2026,Sales,Sale,Off-Plan,Free Hold,Commercial,Area G,Unit,Office,2794813,138.11,138.11,,2,,,,2,2,Master Project G,Project G2
+SIM-004705,11-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Unit,Flat,2503223,118.78,118.78,2 B/R,2,,,,1,1,Master Project G,Project G1
+SIM-004706,13-09-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,2746578,146.2,146.2,3 B/R,0,,,,2,1,Master Project G,Project G2
+SIM-004707,13-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,AREA G,Villa,Villa,3929649,228.49,228.49,3 B/R,2,,,,2,2,Master Project G,Project G4
+SIM-004708,16-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Unit,Flat,736563,33.57,33.57,Studio,2,,,,2,1,Master Project G,Project G3
+SIM-004709,04-09-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area G,Unit,Flat,2167408,113.83,113.83,2 B/R,2,,,,2,1,Master Project G,Project G1
+SIM-004710,25-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,1566916,79.07,79.07,1 B/R,0,,,,1,1,Master Project G,Project G4
+SIM-004711,29-09-2026,Sales,Sale,Off-Plan,Free Hold,Commercial,Area G,Villa,Office,6398405,406.54,406.54,,2,,,,1,1,Master Project G,Project G1
+SIM-004712,07-09-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area G,Unit,Flat,2351363,120.3,120.3,2 B/R,2,,,,1,2,Master Project G,Project G2
+SIM-004713,11-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,1675416,79.02,79.02,1 B/R,0,,,,2,2,Master Project G,Project G4
+SIM-004714,10-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,1432011,66.45,66.45,1 B/R,1,,,,1,1,Master Project G,Project G2
+SIM-004715,02-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Unit,Flat,1313772,65.2,65.2,1 B/R,0,,,,1,1,Master Project G,Project G4
+SIM-004716,06-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Unit,Flat,2196165,99.1,99.1,2 B/R,1,,,,2,2,Master Project G,Project G1
+SIM-004717,06-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,1512805,67.69,67.69,1 B/R,2,,,,1,1,Master Project G,Project G4
+SIM-004718,01-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Villa,Villa,2352344,188.53,188.53,3 B/R,2,,,,2,1,Master Project G,Project G1
+SIM-004719,21-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Unit,Flat,1324007,62.07,62.07,1 B/R,1,,,,2,2,Master Project G,Project G2
+SIM-004720,12-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Unit,Flat,1413318,72.24,72.24,1 B/R,1,,,,1,1,Master Project G,Project G4
+SIM-004721,27-09-2026,Gifts,Grant,Ready,Free Hold,Residential,Area H,Unit,Flat,491736,47.27,47.27,Studio,2,,,,2,1,Master Project H,Project H2
+SIM-004722,07-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,434573,38.37,38.37,Studio,1,,,,2,2,Master Project H,Project H3
+SIM-004723,01-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,1151559,118.49,118.49,2 B/R,1,,,,1,2,Master Project H,Project H3
+SIM-004724,25-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1000271,88.37,88.37,1 B/R,2,,,,2,1,Master Project H,Project H1
+SIM-004725,15-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,781551,75.85,75.85,1 B/R,2,,,,2,2,Master Project H,Project H4
+SIM-004726,10-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,691803,76.71,76.71,1 B/R,1,,,,1,2,Master Project H,Project H2
+SIM-004727,05-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,839521,81.0,81.0,1 B/R,1,,,,2,1,Master Project H,Project H1
+SIM-004728,18-09-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area H,Unit,Flat,1376291,133.75,133.75,2 B/R,1,,,,2,1,Master Project H,Project H2
+SIM-004729,08-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,382468,36.29,36.29,Studio,0,,,,2,2,Master Project H,Project H3
+SIM-004730,19-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,759524,66.26,66.26,1 B/R,0,,,,2,2,Master Project H,Project H2
+SIM-004731,03-09-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,413670,36.31,36.31,Studio,2,,,,2,2,Master Project H,Project H2
+SIM-004732,17-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,873271,78.13,78.13,1 B/R,2,,,,1,1,Master Project H,Project H4
+SIM-004733,14-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,1895693,169.42,169.42,3 B/R,1,,,,1,1,Master Project H,Project H2
+SIM-004734,10-09-2026,Gifts,Grant,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,701306,57.25,57.25,1 B/R,2,,,,1,2,Master Project H,Project H4
+SIM-004735,25-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1145008,115.92,115.92,2 B/R,0,,,,1,2,Master Project H,Project H3
+SIM-004736,27-09-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area H,Unit,Flat,1183788,131.01,131.01,3 B/R,2,,,,1,1,Master Project H,Project H1
+SIM-004737,23-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1613262,157.44,157.44,3 B/R,2,,,,2,2,Master Project H,Project H1
+SIM-004738,29-09-2026,Gifts,Grant,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,1395647,99.65,99.65,2 B/R,1,,,,2,2,Master Project H,Project H2
+SIM-004739,12-09-2026,Sales,Sale,Ready,Free Hold,Residential,AREA H,Unit,Flat,939426,91.69,91.69,2 B/R,2,,,,2,1,Master Project H,Project H3
+SIM-004740,06-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,436766,33.65,33.65,Studio,0,,,,2,2,Master Project H,Project H3
+SIM-004741,06-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,684486,62.95,62.95,1 B/R,1,,,,1,2,Master Project H,Project H1
+SIM-004742,23-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,791553,66.35,66.35,1 B/R,0,,,,1,1,Master Project H,Project H3
+SIM-004743,21-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1188876,105.52,105.52,2 B/R,0,,,,1,2,Master Project H,Project H4
+SIM-004744,19-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Villa,Villa,1922657,281.72,281.72,4 B/R,0,,,,2,1,Master Project H,Project H2
+SIM-004745,29-09-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area H,Unit,Flat,391420,37.47,37.47,Studio,1,,,,1,1,Master Project H,Project H2
+SIM-004746,24-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1518384,124.5,124.5,2 B/R,0,,,,1,2,Master Project H,Project H3
+SIM-004747,15-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1223055,124.57,124.57,2 B/R,0,,,,2,1,Master Project H,Project H4
+SIM-004748,01-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,937589,90.77,90.77,1 B/R,0,,,,1,1,Master Project H,Project H3
+SIM-004749,16-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,904690,79.13,79.13,1 B/R,2,,,,2,2,Master Project H,Project H4
+SIM-004750,03-09-2026,Gifts,Grant,Ready,Free Hold,Residential,Area H,Unit,Flat,802458,68.51,68.51,1 B/R,1,,,,2,2,Master Project H,Project H4
+SIM-004751,25-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,844474,73.51,73.51,1 B/R,0,,,,1,2,Master Project H,Project H4
+SIM-004752,19-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,935336,79.07,79.07,1 B/R,0,,,,2,2,Master Project H,Project H4
+SIM-004753,15-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Villa,Villa,2083323,259.44,259.44,4 B/R,0,,,,1,2,Master Project H,Project H2
+SIM-004754,24-09-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area H,Unit,Flat,1601631,162.89,162.89,3 B/R,0,,,,2,1,Master Project H,Project H2
+SIM-004755,28-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,810514,63.14,63.14,1 B/R,2,,,,1,1,Master Project H,Project H4
+SIM-004756,24-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,534788,57.43,57.43,1 B/R,1,,,,1,1,Master Project H,Project H1
+SIM-004757,02-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,520000,38.53,38.53,Studio,0,,,,2,2,Master Project H,Project H4
+SIM-004758,28-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,636094,64.75,64.75,1 B/R,2,,,,1,2,Master Project H,Project H3
+SIM-004759,20-09-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area H,Unit,Flat,1208860,123.08,123.08,2 B/R,2,,,,1,2,Master Project H,Project H2
+SIM-004760,06-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1197434,99.86,99.86,2 B/R,2,,,,2,2,Master Project H,Project H3
+SIM-004761,07-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,419343,44.19,44.19,Studio,1,,,,2,1,Master Project H,Project H4
+SIM-004762,02-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,602088,42.0,42.0,Studio,1,,,,1,2,Master Project H,Project H4
+SIM-004763,12-09-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area H,Unit,Flat,1291563,121.76,121.76,2 B/R,2,,,,1,2,Master Project H,Project H1
+SIM-004764,07-09-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area H,Unit,Flat,1077861,115.2,115.2,2 B/R,1,,,,1,2,Master Project H,Project H1
+SIM-004765,05-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,598191,44.11,44.11,Studio,1,,,,1,2,Master Project H,Project H1
+SIM-004766,24-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,728505,63.01,63.01,1 B/R,0,,,,1,2,Master Project H,Project H3
+SIM-004767,29-09-2026,Sales,Sale,Ready,Free Hold,Residential,AREA H,Unit,Flat,740176,64.56,64.56,1 B/R,0,,,,2,1,Master Project H,Project H1
+SIM-004768,20-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,482415,40.44,40.44,Studio,1,,,,2,1,Master Project H,Project H3
+SIM-004769,29-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,805185,72.67,72.67,1 B/R,1,,,,1,2,Master Project H,Project H4
+SIM-004770,02-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,661320,60.31,60.31,1 B/R,1,,,,1,2,Master Project H,Project H2
+SIM-004771,30-09-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area H,Unit,Flat,490546,40.84,40.84,Studio,0,,,,1,1,Master Project H,Project H2
+SIM-004772,03-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area I,Unit,Flat,984996,36.68,36.68,Studio,0,,,,1,1,Master Project I,Project I4
+SIM-004773,28-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area I,Unit,Flat,1232556,37.85,37.85,Studio,2,,,,1,1,Master Project I,Project I2
+SIM-004774,29-09-2026,Sales,Sale,Ready,Free Hold,Residential,AREA I,Unit,Flat,2509787,119.16,119.16,2 B/R,2,,,,1,1,Master Project I,Project I2
+SIM-004775,15-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area I,Unit,Flat,3243970,138.29,138.29,3 B/R,0,,,,2,1,Master Project I,Project I3
+SIM-004776,05-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area I,Unit,Flat,2209174,95.4,95.4,2 B/R,0,,,,2,1,Master Project I,Project I1
+SIM-004777,23-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area I,Unit,Flat,2630162,111.55,111.55,2 B/R,2,,,,1,1,Master Project I,Project I2
+SIM-004778,18-09-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area I,Unit,Flat,925147,35.26,35.26,Studio,0,,,,2,2,Master Project I,Project I2
+SIM-004779,24-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area I,Unit,Flat,5748576,186.15,186.15,3 B/R,1,,,,1,2,Master Project I,Project I1
+SIM-004780,21-09-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area I,Unit,Flat,1263698,45.66,45.66,Studio,1,,,,1,2,Master Project I,Project I4
+SIM-004781,06-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area I,Unit,Flat,1680559,62.64,62.64,1 B/R,1,,,,2,2,Master Project I,Project I1
+SIM-004782,24-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area I,Unit,Flat,3157944,112.6,112.6,2 B/R,2,,,,1,1,Master Project I,Project I4
+SIM-004783,08-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area I,Unit,Flat,1900119,81.49,81.49,1 B/R,0,,,,2,1,Master Project I,Project I4
+SIM-004784,14-09-2026,Sales,Sale,Ready,Free Hold,Residential,AREA I,Unit,Flat,2412608,97.26,97.26,2 B/R,2,,,,1,2,Master Project I,Project I1
+SIM-004785,30-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area I,Unit,Flat,1940375,67.29,67.29,1 B/R,1,,,,1,2,Master Project I,Project I4
+SIM-004786,17-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area I,Unit,Flat,3215809,126.76,126.76,2 B/R,1,,,,1,2,Master Project I,Project I4
+SIM-004787,21-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,560915,41.67,41.67,Studio,2,,,,2,2,Master Project J,Project J2
+SIM-004788,26-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1494083,101.74,101.74,2 B/R,1,,,,1,2,Master Project J,Project J2
+SIM-004789,19-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1842933,140.67,140.67,2 B/R,2,,,,1,2,Master Project J,Project J1
+SIM-004790,01-09-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area J,Unit,Flat,1439341,116.81,116.81,2 B/R,0,,,,2,1,Master Project J,Project J2
+SIM-004791,15-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,462488,34.32,34.32,Studio,2,,,,2,1,Master Project J,Project J3
+SIM-004792,05-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Villa,Villa,4037994,441.87,441.87,5 B/R,2,,,,1,1,Master Project J,Project J3
+SIM-004793,10-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Unit,Flat,475794,36.13,36.13,Studio,1,,,,1,1,Master Project J,Project J1
+SIM-004794,12-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1351218,100.85,100.85,2 B/R,2,,,,2,1,Master Project J,Project J2
+SIM-004795,03-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Unit,Flat,504337,36.51,36.51,Studio,0,,,,2,2,Master Project J,Project J3
+SIM-004796,07-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Villa,Villa,2624537,265.32,265.32,4 B/R,0,,,,1,2,Master Project J,Project J1
+SIM-004797,02-09-2026,Gifts,Grant,Ready,Free Hold,Residential,Area J,Unit,Flat,1176819,104.19,104.19,2 B/R,1,,,,1,2,Master Project J,Project J1
+SIM-004798,29-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Villa,Villa,4403967,483.63,483.63,5 B/R,0,,,,1,2,Master Project J,Project J2
+SIM-004799,03-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,AREA J,Unit,Flat,977626,72.06,72.06,1 B/R,2,,,,1,2,Master Project J,Project J2
+SIM-004800,06-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1672160,126.78,126.78,2 B/R,2,,,,1,2,Master Project J,Project J4
+SIM-004801,27-09-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area J,Unit,Flat,1013264,84.81,84.81,1 B/R,2,,,,1,1,Master Project J,Project J4
+SIM-004802,18-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Villa,Villa,3324169,351.27,351.27,4 B/R,1,,,,2,1,Master Project J,Project J2
+SIM-004803,30-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,729414,63.18,63.18,1 B/R,1,,,,2,1,Master Project J,Project J2
+SIM-004804,02-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,622368,39.7,39.7,Studio,2,,,,1,1,Master Project J,Project J4
+SIM-004805,17-09-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,AREA J,Unit,Flat,1003490,108.42,108.42,2 B/R,1,,,,1,1,Master Project J,Project J4
+SIM-004806,02-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,865670,72.38,72.38,1 B/R,2,,,,1,1,Master Project J,Project J3
+SIM-004807,28-09-2026,Sales,Sale,Off-Plan,Free Hold,Commercial,Area J,Unit,Office,1232483,105.75,105.75,,2,,,,1,2,Master Project J,Project J4
+SIM-004808,28-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Unit,Flat,1452043,124.79,124.79,2 B/R,1,,,,2,2,Master Project J,Project J1
+SIM-004809,09-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,2035690,149.94,149.94,3 B/R,1,,,,1,1,Master Project J,Project J4
+SIM-004810,03-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1085183,79.88,79.88,1 B/R,2,,,,2,1,Master Project J,Project J4
+SIM-004811,05-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,933723,61.72,61.72,1 B/R,2,,,,1,2,Master Project J,Project J4
+SIM-004812,21-09-2026,Sales,Sale,Ready,Free Hold,Residential, Area J ,Unit,Flat,830486,81.91,81.91,1 B/R,1,,,,2,1,Master Project J,Project J2
+SIM-004813,27-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1223054,91.81,91.81,2 B/R,0,,,,2,2,Master Project J,Project J2
+SIM-004814,24-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Unit,Flat,1116866,103.95,103.95,2 B/R,2,,,,1,1,Master Project J,Project J2
+SIM-004815,22-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,602244,34.31,34.31,Studio,0,,,,2,2,Master Project J,Project J1
+SIM-004816,06-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,874357,57.55,57.55,1 B/R,2,,,,1,2,Master Project J,Project J3
+SIM-004817,10-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1042893,71.47,71.47,1 B/R,2,,,,2,2,Master Project J,Project J1
+SIM-004818,19-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1694087,129.84,129.84,3 B/R,1,,,,1,2,Master Project J,Project J2
+SIM-004819,18-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1032636,68.9,68.9,1 B/R,1,,,,2,2,Master Project J,Project J3
+SIM-004820,12-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Unit,Flat,1172720,106.59,106.59,2 B/R,2,,,,1,2,Master Project J,Project J4
+SIM-004821,02-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,AREA J,Unit,Flat,1493163,112.45,112.45,2 B/R,2,,,,1,2,Master Project J,Project J3
+SIM-004822,02-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1267919,98.58,98.58,2 B/R,2,,,,1,1,Master Project J,Project J3
+SIM-004823,05-09-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Unit,Flat,1570295,118.1,118.1,2 B/R,1,,,,1,2,Master Project J,Project J3
+SIM-004824,16-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,AREA J,Villa,Villa,2779774,288.88,288.88,4 B/R,2,,,,2,1,Master Project J,Project J2
+SIM-004825,08-09-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,463507,38.29,38.29,Studio,1,,,,1,2,Master Project J,Project J2
+SIM-004826,26-09-2026,Gifts,Grant,Off-Plan,Free Hold,Commercial,Area J,Unit,Office,1286234,122.06,122.06,,0,,,,1,2,Master Project J,Project J1
+SIM-004827,07-09-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,2204012,162.6,162.6,3 B/R,2,,,,2,1,Master Project J,Project J2
+SIM-004828,23-09-2026,Gifts,Grant,Ready,Free Hold,Residential,Area J,Unit,Flat,1492634,114.86,114.86,2 B/R,0,,,,2,1,Master Project J,Project J4
+SIM-004829,11-09-2026,Sales,Sale,Off-Plan,Free Hold,Commercial,Area J,Villa,Office,2170796,240.96,240.96,,2,,,,1,2,Master Project J,Project J3
+SIM-004830,22-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Unit,Flat,639048,65.23,65.23,1 B/R,1,,,,2,2,Master Project A,Project A2
+SIM-004831,15-10-2026,Sales,Sale,Off-Plan,Free Hold,Commercial, Area A ,Villa,Office,2269985,240.97,240.97,,2,,,,1,2,Master Project A,Project A1
+SIM-004832,12-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Unit,Flat,575442,67.75,67.75,1 B/R,1,,,,1,2,Master Project A,Project A4
+SIM-004833,05-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Unit,Flat,1499697,139.86,139.86,3 B/R,2,,,,2,1,Master Project A,Project A4
+SIM-004834,10-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Villa,Villa,2464378,306.61,306.61,4 B/R,1,,,,1,2,Master Project A,Project A3
+SIM-004835,13-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Unit,Flat,792678,65.12,65.12,1 B/R,0,,,,1,1,Master Project A,Project A4
+SIM-004836,29-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,1370938,126.39,126.39,2 B/R,2,,,,1,2,Master Project A,Project A3
+SIM-004837,07-10-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area A,Unit,Flat,1566998,160.04,160.04,3 B/R,2,,,,2,2,Master Project A,Project A4
+SIM-004838,28-10-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,823865,78.37,78.37,1 B/R,0,,,,2,1,Master Project A,Project A1
+SIM-004839,11-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,1848167,175.7,175.7,3 B/R,0,,,,1,1,Master Project A,Project A4
+SIM-004840,29-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Unit,Flat,927487,82.43,82.43,1 B/R,1,,,,2,2,Master Project A,Project A4
+SIM-004841,09-10-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,951979,76.99,76.99,1 B/R,0,,,,1,1,Master Project A,Project A4
+SIM-004842,09-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,1744773,145.63,145.63,2 B/R,1,,,,1,2,Master Project A,Project A2
+SIM-004843,22-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Villa,Villa,2019314,240.39,240.39,3 B/R,1,,,,1,2,Master Project A,Project A1
+SIM-004844,25-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Unit,Flat,1047834,97.11,97.11,2 B/R,1,,,,1,2,Master Project A,Project A3
+SIM-004845,07-10-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area A,Villa,Villa,1804672,189.27,189.27,3 B/R,1,,,,1,2,Master Project A,Project A1
+SIM-004846,14-10-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area A,Villa,Villa,3006389,352.57,352.57,4 B/R,0,,,,2,2,Master Project A,Project A4
+SIM-004847,15-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,AREA A,Unit,Flat,1820138,181.6,181.6,3 B/R,1,,,,2,1,Master Project A,Project A4
+SIM-004848,30-10-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Commercial,Area A,Villa,Office,2318011,286.29,286.29,,0,,,,2,2,Master Project A,Project A3
+SIM-004849,29-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Villa,Villa,2244532,301.63,301.63,4 B/R,1,,,,2,1,Master Project A,Project A1
+SIM-004850,25-10-2026,Gifts,Grant,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,1427866,128.9,128.9,3 B/R,0,,,,1,1,Master Project A,Project A4
+SIM-004851,07-10-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area A,Unit,Flat,1362293,139.89,139.89,3 B/R,2,,,,2,2,Master Project A,Project A2
+SIM-004852,23-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,842308,74.37,74.37,1 B/R,0,,,,1,1,Master Project A,Project A2
+SIM-004853,10-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Unit,Flat,1462535,112.94,112.94,2 B/R,0,,,,2,1,Master Project A,Project A2
+SIM-004854,27-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,1025225,83.12,83.12,1 B/R,1,,,,1,1,Master Project A,Project A3
+SIM-004855,21-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Villa,Villa,2572046,297.89,297.89,4 B/R,0,,,,2,2,Master Project A,Project A4
+SIM-004856,27-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,987234,89.77,89.77,2 B/R,1,,,,2,1,Master Project A,Project A2
+SIM-004857,24-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,1053633,90.7,90.7,2 B/R,0,,,,2,2,Master Project A,Project A1
+SIM-004858,01-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Villa,Villa,3595248,427.06,427.06,5 B/R,2,,,,2,2,Master Project A,Project A2
+SIM-004859,27-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Unit,Flat,799103,72.65,72.65,1 B/R,0,,,,2,2,Master Project A,Project A2
+SIM-004860,02-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Villa,Villa,1915532,185.74,185.74,3 B/R,1,,,,2,1,Master Project A,Project A1
+SIM-004861,04-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,732238,65.18,65.18,1 B/R,1,,,,2,1,Master Project A,Project A3
+SIM-004862,20-10-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,1334680,119.49,119.49,2 B/R,0,,,,2,1,Master Project A,Project A2
+SIM-004863,16-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area B,Unit,Flat,3891680,162.41,162.41,3 B/R,0,,,,1,2,Master Project B,Project B3
+SIM-004864,20-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area B,Villa,Villa,3833189,173.46,173.46,3 B/R,0,,,,1,1,Master Project B,Project B2
+SIM-004865,14-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area B,Unit,Flat,2434296,129.96,129.96,2 B/R,0,,,,2,2,Master Project B,Project B2
+SIM-004866,06-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area B,Unit,Flat,1329343,40.98,40.98,Studio,1,,,,2,2,Master Project B,Project B3
+SIM-004867,28-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area B,Unit,Flat,974273,33.9,33.9,Studio,1,,,,2,1,Master Project B,Project B4
+SIM-004868,08-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area B,Unit,Flat,1484847,45.17,45.17,Studio,2,,,,2,2,Master Project B,Project B1
+SIM-004869,15-10-2026,Sales,Sale,Ready,Free Hold,Residential, Area B ,Villa,Villa,4304784,285.18,285.18,4 B/R,0,,,,1,2,Master Project B,Project B3
+SIM-004870,07-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area B,Villa,Villa,5086280,256.14,256.14,4 B/R,2,,,,2,2,Master Project B,Project B2
+SIM-004871,23-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area B,Unit,Flat,1016986,37.85,37.85,Studio,2,,,,1,1,Master Project B,Project B4
+SIM-004872,23-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area B,Unit,Flat,3034360,140.56,140.56,3 B/R,2,,,,1,2,Master Project B,Project B3
+SIM-004873,13-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area B,Unit,Flat,1568873,77.79,77.79,1 B/R,0,,,,2,2,Master Project B,Project B1
+SIM-004874,23-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area B,Unit,Flat,2247986,91.61,91.61,1 B/R,1,,,,2,2,Master Project B,Project B4
+SIM-004875,22-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area C,Unit,Flat,2927969,150.61,150.61,3 B/R,0,,,,1,1,Master Project C,Project C3
+SIM-004876,22-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area C,Unit,Flat,1601961,73.77,73.77,1 B/R,0,,,,2,1,Master Project C,Project C1
+SIM-004877,24-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area C,Unit,Flat,1473044,70.17,70.17,1 B/R,1,,,,1,2,Master Project C,Project C2
+SIM-004878,24-10-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area C,Unit,Flat,1080754,51.28,51.28,Studio,1,,,,1,2,Master Project C,Project C2
+SIM-004879,27-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area C,Unit,Flat,1387020,85.82,85.82,1 B/R,1,,,,2,1,Master Project C,Project C1
+SIM-004880,28-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area C,Villa,Villa,3897574,282.45,282.45,4 B/R,0,,,,1,1,Master Project C,Project C1
+SIM-004881,01-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area C,Unit,Flat,1586927,76.31,76.31,1 B/R,1,,,,1,1,Master Project C,Project C4
+SIM-004882,04-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area C,Unit,Flat,3338138,173.69,173.69,3 B/R,2,,,,2,2,Master Project C,Project C3
+SIM-004883,18-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area C,Villa,Villa,3446632,296.2,296.2,4 B/R,0,,,,1,2,Master Project C,Project C1
+SIM-004884,19-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,1227011,68.96,68.96,1 B/R,2,,,,2,2,Master Project D,Project D3
+SIM-004885,21-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,1053386,65.5,65.5,1 B/R,2,,,,1,1,Master Project D,Project D1
+SIM-004886,11-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,911740,44.06,44.06,Studio,1,,,,2,1,Master Project D,Project D3
+SIM-004887,16-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area D,Unit,Flat,2015790,127.37,127.37,2 B/R,2,,,,1,1,Master Project D,Project D4
+SIM-004888,24-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,2030769,110.16,110.16,2 B/R,2,,,,1,2,Master Project D,Project D2
+SIM-004889,31-10-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Commercial,Area D,Unit,Office,1677605,109.96,109.96,,0,,,,2,1,Master Project D,Project D1
+SIM-004890,15-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,878144,42.3,42.3,Studio,0,,,,1,1,Master Project D,Project D4
+SIM-004891,31-10-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area D,Unit,Flat,1240843,64.91,64.91,1 B/R,2,,,,2,1,Master Project D,Project D2
+SIM-004892,01-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,1516270,89.4,89.4,2 B/R,0,,,,2,2,Master Project D,Project D3
+SIM-004893,21-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area D,Unit,Flat,2178461,182.73,182.73,3 B/R,0,,,,1,2,Master Project D,Project D3
+SIM-004894,10-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,AREA D,Unit,Flat,2886293,160.67,160.67,3 B/R,0,,,,1,2,Master Project D,Project D4
+SIM-004895,09-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,2560845,121.11,121.11,2 B/R,1,,,,2,2,Master Project D,Project D2
+SIM-004896,03-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,871730,40.76,40.76,Studio,1,,,,2,2,Master Project D,Project D3
+SIM-004897,13-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area D,Unit,Flat,784829,41.37,41.37,Studio,2,,,,2,1,Master Project D,Project D3
+SIM-004898,14-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area D,Unit,Flat,1268573,69.72,69.72,1 B/R,2,,,,2,1,Master Project D,Project D3
+SIM-004899,31-10-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Commercial,Area D,Unit,Office,1889013,113.82,113.82,,2,,,,1,2,Master Project D,Project D2
+SIM-004900,05-10-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area D,Unit,Flat,1269262,69.47,69.47,1 B/R,2,,,,2,1,Master Project D,Project D1
+SIM-004901,01-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,1461205,77.61,77.61,1 B/R,0,,,,2,2,Master Project D,Project D2
+SIM-004902,10-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,1321007,87.22,87.22,1 B/R,2,,,,2,2,Master Project D,Project D3
+SIM-004903,25-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential, Area D ,Unit,Flat,862610,43.4,43.4,Studio,2,,,,1,1,Master Project D,Project D1
+SIM-004904,06-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,1082759,43.45,43.45,Studio,0,,,,1,1,Master Project D,Project D2
+SIM-004905,17-10-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Commercial,Area D,Unit,Office,1392794,90.13,90.13,,2,,,,1,1,Master Project D,Project D3
+SIM-004906,20-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential, Area D ,Unit,Flat,1272133,71.14,71.14,1 B/R,1,,,,2,1,Master Project D,Project D1
+SIM-004907,03-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1529458,99.16,99.16,2 B/R,0,,,,1,1,Master Project E,Project E2
+SIM-004908,27-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1831093,115.11,115.11,2 B/R,2,,,,2,2,Master Project E,Project E4
+SIM-004909,31-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1194566,99.69,99.69,2 B/R,1,,,,2,1,Master Project E,Project E4
+SIM-004910,30-10-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1549815,91.25,91.25,2 B/R,0,,,,2,2,Master Project E,Project E1
+SIM-004911,22-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1105380,75.44,75.44,1 B/R,2,,,,2,2,Master Project E,Project E3
+SIM-004912,14-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1738415,114.37,114.37,2 B/R,2,,,,2,1,Master Project E,Project E3
+SIM-004913,13-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1135124,70.8,70.8,1 B/R,1,,,,1,1,Master Project E,Project E2
+SIM-004914,09-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area E,Unit,Flat,1953139,117.02,117.02,2 B/R,2,,,,1,2,Master Project E,Project E2
+SIM-004915,30-10-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1549165,95.95,95.95,2 B/R,2,,,,1,1,Master Project E,Project E1
+SIM-004916,10-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1068008,70.43,70.43,1 B/R,1,,,,2,2,Master Project E,Project E4
+SIM-004917,16-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,2380817,145.01,145.01,3 B/R,0,,,,2,2,Master Project E,Project E2
+SIM-004918,31-10-2026,Gifts,Grant,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1246801,73.04,73.04,1 B/R,0,,,,1,1,Master Project E,Project E2
+SIM-004919,15-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Villa,Villa,2603982,187.52,187.52,3 B/R,2,,,,1,1,Master Project E,Project E3
+SIM-004920,22-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1856273,100.35,100.35,2 B/R,2,,,,1,2,Master Project E,Project E3
+SIM-004921,12-10-2026,Sales,Sale,Off-Plan,Free Hold,Commercial,Area E,Unit,Office,1322475,73.59,73.59,,2,,,,2,1,Master Project E,Project E1
+SIM-004922,29-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area E,Unit,Flat,1521125,92.87,92.87,1 B/R,2,,,,2,1,Master Project E,Project E2
+SIM-004923,31-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Villa,Villa,2313936,185.91,185.91,3 B/R,2,,,,2,2,Master Project E,Project E1
+SIM-004924,29-10-2026,Sales,Sale,Off-Plan,Free Hold,Commercial,Area E,Unit,Office,1481228,96.2,96.2,,0,,,,1,2,Master Project E,Project E1
+SIM-004925,14-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area E,Unit,Flat,2308955,154.83,154.83,3 B/R,1,,,,1,1,Master Project E,Project E4
+SIM-004926,25-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1046065,66.05,66.05,1 B/R,1,,,,1,1,Master Project E,Project E1
+SIM-004927,22-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1902781,108.0,108.0,2 B/R,1,,,,2,2,Master Project E,Project E1
+SIM-004928,17-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area E,Unit,Flat,1693958,86.86,86.86,1 B/R,1,,,,1,1,Master Project E,Project E2
+SIM-004929,22-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Villa,Villa,2405765,229.34,229.34,3 B/R,2,,,,1,2,Master Project E,Project E3
+SIM-004930,16-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1805070,125.15,125.15,3 B/R,1,,,,1,1,Master Project E,Project E3
+SIM-004931,25-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1717491,99.65,99.65,2 B/R,1,,,,1,1,Master Project E,Project E1
+SIM-004932,22-10-2026,Gifts,Grant,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,998665,60.73,60.73,1 B/R,0,,,,1,2,Master Project E,Project E1
+SIM-004933,20-10-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Commercial,Area E,Unit,Office,1216910,105.1,105.1,,2,,,,1,1,Master Project E,Project E1
+SIM-004934,26-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,996722,50.47,50.47,Studio,2,,,,2,1,Master Project E,Project E3
+SIM-004935,04-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1777361,123.98,123.98,2 B/R,2,,,,2,2,Master Project E,Project E3
+SIM-004936,27-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,775464,34.11,34.11,Studio,1,,,,1,2,Master Project E,Project E2
+SIM-004937,22-10-2026,Gifts,Grant,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1739012,126.08,126.08,3 B/R,1,,,,2,1,Master Project E,Project E2
+SIM-004938,16-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1007507,68.45,68.45,1 B/R,0,,,,1,1,Master Project E,Project E2
+SIM-004939,18-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area E,Unit,Flat,1894558,138.36,138.36,3 B/R,1,,,,2,1,Master Project E,Project E3
+SIM-004940,24-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,2388570,149.07,149.07,2 B/R,2,,,,2,2,Master Project E,Project E4
+SIM-004941,20-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area E,Unit,Flat,961215,70.18,70.18,1 B/R,1,,,,2,2,Master Project E,Project E3
+SIM-004942,15-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1415729,95.53,95.53,1 B/R,0,,,,2,2,Master Project E,Project E1
+SIM-004943,07-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1310417,78.11,78.11,1 B/R,1,,,,2,1,Master Project E,Project E3
+SIM-004944,01-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,663650,37.34,37.34,Studio,2,,,,2,2,Master Project E,Project E4
+SIM-004945,20-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1587445,108.87,108.87,2 B/R,0,,,,1,1,Master Project E,Project E4
+SIM-004946,25-10-2026,Gifts,Grant,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1084377,71.71,71.71,1 B/R,1,,,,2,1,Master Project E,Project E4
+SIM-004947,28-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,2367990,147.1,147.1,2 B/R,1,,,,2,2,Master Project E,Project E3
+SIM-004948,04-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1051686,74.24,74.24,1 B/R,2,,,,2,2,Master Project E,Project E2
+SIM-004949,29-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Villa,Villa,4612444,448.57,448.57,5 B/R,0,,,,1,2,Master Project F,Project F2
+SIM-004950,11-10-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,1660945,113.74,113.74,2 B/R,2,,,,1,1,Master Project F,Project F1
+SIM-004951,22-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,1078696,67.93,67.93,1 B/R,1,,,,2,2,Master Project F,Project F4
+SIM-004952,22-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,1657627,115.75,115.75,2 B/R,0,,,,1,2,Master Project F,Project F2
+SIM-004953,02-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,922182,58.37,58.37,1 B/R,2,,,,1,1,Master Project F,Project F1
+SIM-004954,31-10-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,707381,41.66,41.66,Studio,2,,,,2,1,Master Project F,Project F2
+SIM-004955,14-10-2026,Sales,Sale,Ready,Free Hold,Residential, Area F ,Unit,Flat,484874,33.57,33.57,Studio,2,,,,2,2,Master Project F,Project F3
+SIM-004956,26-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,939611,67.07,67.07,1 B/R,1,,,,2,2,Master Project F,Project F3
+SIM-004957,07-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,498561,33.36,33.36,Studio,1,,,,2,1,Master Project F,Project F1
+SIM-004958,30-10-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area F,Villa,Villa,3363620,245.66,245.66,4 B/R,1,,,,2,1,Master Project F,Project F3
+SIM-004959,17-10-2026,Sales,Sale,Off-Plan,Free Hold,Commercial,Area F,Unit,Office,1637614,122.61,122.61,,0,,,,1,1,Master Project F,Project F2
+SIM-004960,06-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Villa,Villa,2573684,227.32,227.32,4 B/R,1,,,,2,2,Master Project F,Project F4
+SIM-004961,25-10-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area F,Unit,Flat,1735825,132.03,132.03,3 B/R,0,,,,2,2,Master Project F,Project F2
+SIM-004962,30-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,2394346,209.29,209.29,3 B/R,0,,,,1,2,Master Project F,Project F1
+SIM-004963,20-10-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,4660626,386.63,386.63,5 B/R,2,,,,2,2,Master Project F,Project F2
+SIM-004964,22-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,2076645,160.6,160.6,3 B/R,1,,,,1,1,Master Project F,Project F4
+SIM-004965,04-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Villa,Villa,2823377,222.06,222.06,3 B/R,1,,,,1,2,Master Project F,Project F2
+SIM-004966,26-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,2179251,190.89,190.89,3 B/R,0,,,,2,2,Master Project F,Project F3
+SIM-004967,28-10-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area F,Villa,Villa,3248446,277.86,277.86,4 B/R,0,,,,1,1,Master Project F,Project F2
+SIM-004968,29-10-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,3505665,317.52,317.52,4 B/R,1,,,,2,2,Master Project F,Project F4
+SIM-004969,19-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,1934520,137.85,137.85,2 B/R,2,,,,1,2,Master Project F,Project F3
+SIM-004970,14-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Villa,Villa,3007615,256.96,256.96,4 B/R,0,,,,1,1,Master Project F,Project F1
+SIM-004971,17-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,4375209,351.34,351.34,4 B/R,0,,,,1,1,Master Project F,Project F2
+SIM-004972,25-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,913528,65.53,65.53,1 B/R,2,,,,2,1,Master Project F,Project F4
+SIM-004973,07-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Villa,Villa,1876347,192.91,192.91,3 B/R,0,,,,1,1,Master Project F,Project F2
+SIM-004974,30-10-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area F,Villa,Villa,3982460,414.44,414.44,5 B/R,1,,,,1,2,Master Project F,Project F2
+SIM-004975,21-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,584537,38.6,38.6,Studio,0,,,,2,1,Master Project F,Project F2
+SIM-004976,25-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,540586,30.88,30.88,Studio,1,,,,1,2,Master Project F,Project F2
+SIM-004977,06-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,2719849,222.79,222.79,4 B/R,2,,,,2,2,Master Project F,Project F1
+SIM-004978,23-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,1110473,74.4,74.4,1 B/R,2,,,,1,2,Master Project F,Project F4
+SIM-004979,01-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,AREA F,Unit,Flat,623387,41.34,41.34,Studio,2,,,,1,2,Master Project F,Project F2
+SIM-004980,06-10-2026,Gifts,Grant,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,592687,39.66,39.66,Studio,1,,,,2,2,Master Project F,Project F1
+SIM-004981,05-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,1607392,115.65,115.65,2 B/R,0,,,,1,1,Master Project F,Project F1
+SIM-004982,04-10-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential, Area F ,Villa,Villa,2158962,178.59,178.59,3 B/R,0,,,,1,1,Master Project F,Project F2
+SIM-004983,01-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,3674108,333.63,333.63,4 B/R,1,,,,1,1,Master Project F,Project F3
+SIM-004984,12-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,AREA F,Villa,Villa,4281659,350.81,350.81,4 B/R,1,,,,1,2,Master Project F,Project F1
+SIM-004985,03-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Villa,Villa,2117134,200.55,200.55,3 B/R,2,,,,2,1,Master Project F,Project F4
+SIM-004986,31-10-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area F,Unit,Flat,910715,65.98,65.98,1 B/R,1,,,,1,2,Master Project F,Project F3
+SIM-004987,09-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,1526888,116.58,116.58,2 B/R,1,,,,1,1,Master Project F,Project F4
+SIM-004988,07-10-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area F,Unit,Flat,1589490,116.68,116.68,2 B/R,1,,,,2,1,Master Project F,Project F4
+SIM-004989,01-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Villa,Villa,2563474,257.8,257.8,4 B/R,0,,,,1,2,Master Project F,Project F2
+SIM-004990,26-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,931710,79.3,79.3,1 B/R,1,,,,1,1,Master Project F,Project F4
+SIM-004991,09-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,1508960,82.28,82.28,1 B/R,1,,,,1,1,Master Project G,Project G4
+SIM-004992,07-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,1840521,79.42,79.42,1 B/R,0,,,,1,1,Master Project G,Project G1
+SIM-004993,30-10-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,1843877,83.21,83.21,1 B/R,2,,,,1,1,Master Project G,Project G4
+SIM-004994,22-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Villa,Villa,3169692,213.93,213.93,3 B/R,1,,,,2,2,Master Project G,Project G3
+SIM-004995,23-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,1427430,68.59,68.59,1 B/R,0,,,,2,2,Master Project G,Project G2
+SIM-004996,05-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Unit,Flat,1732242,79.46,79.46,1 B/R,1,,,,1,2,Master Project G,Project G2
+SIM-004997,08-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,838650,33.96,33.96,Studio,2,,,,1,1,Master Project G,Project G1
+SIM-004998,20-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,2371873,107.72,107.72,2 B/R,2,,,,2,1,Master Project G,Project G1
+SIM-004999,08-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,1165945,42.0,42.0,Studio,2,,,,2,1,Master Project G,Project G4
+SIM-005000,11-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Unit,Flat,995428,44.5,44.5,Studio,1,,,,2,1,Master Project G,Project G4
+SIM-005001,21-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,923329,38.95,38.95,Studio,2,,,,2,2,Master Project G,Project G4
+SIM-005002,10-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Unit,Flat,2667336,141.1,141.1,2 B/R,1,,,,1,2,Master Project G,Project G1
+SIM-005003,04-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Unit,Flat,1241516,61.24,61.24,1 B/R,0,,,,1,2,Master Project G,Project G3
+SIM-005004,01-10-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,969340,40.64,40.64,Studio,2,,,,1,2,Master Project G,Project G2
+SIM-005005,31-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Villa,Villa,3166692,215.2,215.2,3 B/R,1,,,,2,1,Master Project G,Project G3
+SIM-005006,28-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,1909417,103.15,103.15,2 B/R,0,,,,2,1,Master Project G,Project G1
+SIM-005007,26-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Villa,Villa,2644436,201.06,201.06,3 B/R,2,,,,1,2,Master Project G,Project G4
+SIM-005008,25-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,981792,107.71,107.71,2 B/R,0,,,,1,1,Master Project H,Project H4
+SIM-005009,03-10-2026,Sales,Sale,Off-Plan,Free Hold,Commercial,Area H,Unit,Office,1692250,144.3,144.3,,1,,,,2,2,Master Project H,Project H4
+SIM-005010,20-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,458732,37.73,37.73,Studio,1,,,,1,2,Master Project H,Project H1
+SIM-005011,15-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,981389,93.71,93.71,2 B/R,1,,,,2,2,Master Project H,Project H1
+SIM-005012,21-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,721169,70.16,70.16,1 B/R,2,,,,2,2,Master Project H,Project H3
+SIM-005013,03-10-2026,Gifts,Grant,Ready,Free Hold,Residential,Area H,Unit,Flat,451299,41.46,41.46,Studio,0,,,,1,2,Master Project H,Project H4
+SIM-005014,05-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1272465,147.53,147.53,3 B/R,1,,,,1,1,Master Project H,Project H4
+SIM-005015,09-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,652868,61.88,61.88,1 B/R,2,,,,1,1,Master Project H,Project H2
+SIM-005016,18-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,902507,93.24,93.24,2 B/R,2,,,,1,2,Master Project H,Project H4
+SIM-005017,30-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,715225,61.77,61.77,1 B/R,0,,,,1,1,Master Project H,Project H3
+SIM-005018,03-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,858322,72.46,72.46,1 B/R,0,,,,1,2,Master Project H,Project H1
+SIM-005019,14-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,420875,37.75,37.75,Studio,1,,,,2,2,Master Project H,Project H3
+SIM-005020,21-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,786872,68.93,68.93,1 B/R,2,,,,1,1,Master Project H,Project H2
+SIM-005021,05-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,1253665,113.91,113.91,2 B/R,0,,,,2,1,Master Project H,Project H2
+SIM-005022,06-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,558911,41.23,41.23,Studio,0,,,,2,1,Master Project H,Project H4
+SIM-005023,20-10-2026,Sales,Sale,Ready,Free Hold,Residential,AREA H,Unit,Flat,1228839,128.76,128.76,2 B/R,1,,,,2,1,Master Project H,Project H4
+SIM-005024,28-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,648994,67.96,67.96,1 B/R,2,,,,1,2,Master Project H,Project H1
+SIM-005025,15-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1435558,161.25,161.25,3 B/R,2,,,,2,2,Master Project H,Project H3
+SIM-005026,28-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,518060,41.33,41.33,Studio,0,,,,1,1,Master Project H,Project H1
+SIM-005027,17-10-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area H,Unit,Flat,574520,65.61,65.61,1 B/R,2,,,,2,1,Master Project H,Project H4
+SIM-005028,26-10-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area H,Unit,Flat,818825,64.08,64.08,1 B/R,1,,,,2,2,Master Project H,Project H2
+SIM-005029,07-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,931848,86.68,86.68,1 B/R,0,,,,1,1,Master Project H,Project H2
+SIM-005030,28-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1278842,151.23,151.23,3 B/R,0,,,,2,1,Master Project H,Project H1
+SIM-005031,30-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,476292,38.05,38.05,Studio,2,,,,1,2,Master Project H,Project H4
+SIM-005032,02-10-2026,Sales,Sale,Ready,Free Hold,Commercial,Area H,Unit,Office,425055,35.76,35.76,,0,,,,1,1,Master Project H,Project H4
+SIM-005033,07-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,830657,69.58,69.58,1 B/R,1,,,,1,1,Master Project H,Project H4
+SIM-005034,02-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,623199,65.15,65.15,1 B/R,0,,,,2,2,Master Project H,Project H2
+SIM-005035,09-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,929089,84.64,84.64,2 B/R,0,,,,2,2,Master Project H,Project H1
+SIM-005036,08-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,723870,62.94,62.94,1 B/R,0,,,,2,2,Master Project H,Project H3
+SIM-005037,05-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1956903,201.14,201.14,3 B/R,2,,,,1,2,Master Project H,Project H3
+SIM-005038,09-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,476202,38.22,38.22,Studio,1,,,,2,1,Master Project H,Project H2
+SIM-005039,21-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1136227,100.92,100.92,2 B/R,0,,,,2,2,Master Project H,Project H4
+SIM-005040,16-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,562824,50.74,50.74,Studio,0,,,,1,1,Master Project H,Project H4
+SIM-005041,07-10-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area H,Unit,Flat,1114907,115.62,115.62,2 B/R,2,,,,2,2,Master Project H,Project H3
+SIM-005042,13-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,1242106,125.18,125.18,2 B/R,0,,,,2,2,Master Project H,Project H3
+SIM-005043,01-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,821236,71.05,71.05,1 B/R,2,,,,2,1,Master Project H,Project H2
+SIM-005044,26-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area I,Unit,Flat,2350679,76.2,76.2,1 B/R,2,,,,2,2,Master Project I,Project I4
+SIM-005045,10-10-2026,Sales,Sale,Ready,Free Hold,Commercial,Area I,Unit,Office,2695437,105.59,105.59,,1,,,,2,1,Master Project I,Project I1
+SIM-005046,27-10-2026,Gifts,Grant,Ready,Free Hold,Residential,Area I,Unit,Flat,2849927,126.91,126.91,3 B/R,2,,,,2,1,Master Project I,Project I3
+SIM-005047,06-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area I,Unit,Flat,1294244,41.02,41.02,Studio,2,,,,1,1,Master Project I,Project I2
+SIM-005048,26-10-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area I,Unit,Flat,2997380,144.22,144.22,3 B/R,1,,,,2,2,Master Project I,Project I3
+SIM-005049,16-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,961970,65.51,65.51,1 B/R,1,,,,2,1,Master Project J,Project J4
+SIM-005050,31-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,2112136,158.37,158.37,3 B/R,1,,,,1,1,Master Project J,Project J1
+SIM-005051,28-10-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1178383,87.15,87.15,1 B/R,1,,,,1,2,Master Project J,Project J1
+SIM-005052,16-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Unit,Flat,1177604,109.0,109.0,2 B/R,2,,,,2,1,Master Project J,Project J2
+SIM-005053,05-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Unit,Flat,1434493,99.04,99.04,2 B/R,1,,,,2,2,Master Project J,Project J2
+SIM-005054,21-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Unit,Flat,1195261,108.5,108.5,2 B/R,2,,,,1,1,Master Project J,Project J2
+SIM-005055,30-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1879572,155.76,155.76,3 B/R,2,,,,1,1,Master Project J,Project J4
+SIM-005056,31-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,970671,70.22,70.22,1 B/R,2,,,,2,1,Master Project J,Project J3
+SIM-005057,01-10-2026,Gifts,Grant,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1670301,120.64,120.64,2 B/R,0,,,,1,1,Master Project J,Project J1
+SIM-005058,25-10-2026,Sales,Sale,Ready,Free Hold,Residential,AREA J,Unit,Flat,1290752,116.29,116.29,2 B/R,1,,,,1,2,Master Project J,Project J4
+SIM-005059,29-10-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area J,Unit,Flat,1037112,72.57,72.57,1 B/R,1,,,,1,1,Master Project J,Project J4
+SIM-005060,13-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,531243,34.22,34.22,Studio,2,,,,2,1,Master Project J,Project J1
+SIM-005061,06-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential, Area J ,Unit,Flat,1272249,82.79,82.79,1 B/R,2,,,,2,2,Master Project J,Project J4
+SIM-005062,05-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1233631,83.76,83.76,1 B/R,2,,,,2,1,Master Project J,Project J4
+SIM-005063,14-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential, Area J ,Unit,Flat,692888,47.09,47.09,Studio,2,,,,2,2,Master Project J,Project J1
+SIM-005064,04-10-2026,Gifts,Grant,Ready,Free Hold,Residential,Area J,Villa,Villa,2068282,203.23,203.23,3 B/R,0,,,,1,2,Master Project J,Project J3
+SIM-005065,17-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,626858,38.68,38.68,Studio,2,,,,2,1,Master Project J,Project J3
+SIM-005066,22-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Unit,Flat,1290453,117.78,117.78,2 B/R,1,,,,1,1,Master Project J,Project J4
+SIM-005067,26-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Unit,Flat,930125,66.11,66.11,1 B/R,1,,,,2,1,Master Project J,Project J3
+SIM-005068,31-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,538106,33.65,33.65,Studio,0,,,,1,1,Master Project J,Project J3
+SIM-005069,25-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1720192,116.5,116.5,2 B/R,1,,,,2,1,Master Project J,Project J2
+SIM-005070,03-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Unit,Flat,517179,37.61,37.61,Studio,2,,,,1,2,Master Project J,Project J2
+SIM-005071,01-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,961653,69.67,69.67,1 B/R,1,,,,2,2,Master Project J,Project J2
+SIM-005072,30-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,971423,76.08,76.08,1 B/R,1,,,,1,1,Master Project J,Project J1
+SIM-005073,13-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,941141,81.9,81.9,1 B/R,0,,,,1,1,Master Project J,Project J3
+SIM-005074,23-10-2026,Sales,Sale,Ready,Free Hold,Residential,AREA J,Unit,Flat,1010395,94.54,94.54,2 B/R,1,,,,1,2,Master Project J,Project J3
+SIM-005075,28-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,771385,57.76,57.76,1 B/R,2,,,,1,2,Master Project J,Project J2
+SIM-005076,10-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,832586,62.44,62.44,1 B/R,0,,,,2,1,Master Project J,Project J4
+SIM-005077,04-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,AREA J,Unit,Flat,1160235,89.33,89.33,1 B/R,1,,,,2,1,Master Project J,Project J4
+SIM-005078,31-10-2026,Sales,Sale,Off-Plan,Free Hold,Commercial,Area J,Unit,Office,1011817,65.85,65.85,,1,,,,2,1,Master Project J,Project J3
+SIM-005079,04-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Unit,Flat,749424,64.43,64.43,1 B/R,2,,,,2,1,Master Project J,Project J4
+SIM-005080,26-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Villa,Villa,1770183,202.52,202.52,3 B/R,2,,,,1,1,Master Project J,Project J3
+SIM-005081,08-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Villa,Villa,3843455,420.04,420.04,5 B/R,1,,,,1,1,Master Project J,Project J4
+SIM-005082,10-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,887879,60.57,60.57,1 B/R,2,,,,1,1,Master Project J,Project J2
+SIM-005083,03-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1905439,133.31,133.31,2 B/R,1,,,,2,1,Master Project J,Project J1
+SIM-005084,16-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Villa,Villa,1957578,201.32,201.32,3 B/R,1,,,,1,2,Master Project J,Project J4
+SIM-005085,19-10-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,2017156,138.59,138.59,3 B/R,2,,,,2,2,Master Project J,Project J2
+SIM-005086,30-10-2026,Gifts,Grant,Ready,Free Hold,Residential,Area J,Unit,Flat,1851380,138.74,138.74,2 B/R,0,,,,2,1,Master Project J,Project J3
+SIM-005087,29-10-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,633504,41.4,41.4,Studio,2,,,,2,1,Master Project J,Project J1
+SIM-005088,02-10-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Unit,Flat,1787915,177.57,177.57,3 B/R,1,,,,1,1,Master Project J,Project J1
+SIM-005089,05-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Villa,Villa,2320937,247.71,247.71,4 B/R,2,,,,2,2,Master Project A,Project A4
+SIM-005090,09-11-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area A,Unit,Flat,1106430,100.7,100.7,2 B/R,2,,,,2,1,Master Project A,Project A2
+SIM-005091,21-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,723469,58.41,58.41,1 B/R,0,,,,2,1,Master Project A,Project A3
+SIM-005092,24-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Villa,Villa,1760142,219.54,219.54,3 B/R,2,,,,2,1,Master Project A,Project A3
+SIM-005093,23-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Villa,Villa,2432661,305.29,305.29,4 B/R,0,,,,2,2,Master Project A,Project A1
+SIM-005094,07-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,626183,43.18,43.18,Studio,2,,,,1,1,Master Project A,Project A2
+SIM-005095,20-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Unit,Flat,555435,41.48,41.48,Studio,0,,,,2,2,Master Project A,Project A1
+SIM-005096,14-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,1132855,83.68,83.68,1 B/R,2,,,,1,2,Master Project A,Project A4
+SIM-005097,29-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,1126834,95.05,95.05,2 B/R,0,,,,1,2,Master Project A,Project A1
+SIM-005098,15-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Villa,Villa,1620628,171.07,171.07,3 B/R,2,,,,2,2,Master Project A,Project A2
+SIM-005099,09-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Villa,Villa,2029894,230.94,230.94,3 B/R,2,,,,1,2,Master Project A,Project A1
+SIM-005100,22-11-2026,Gifts,Grant,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,995291,78.43,78.43,1 B/R,1,,,,2,1,Master Project A,Project A4
+SIM-005101,16-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Villa,Villa,1283076,168.43,168.43,3 B/R,2,,,,1,2,Master Project A,Project A2
+SIM-005102,21-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Villa,Villa,2060323,231.32,231.32,4 B/R,1,,,,1,2,Master Project A,Project A4
+SIM-005103,04-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,916995,77.18,77.18,1 B/R,2,,,,2,2,Master Project A,Project A2
+SIM-005104,02-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Unit,Flat,477151,40.57,40.57,Studio,1,,,,1,2,Master Project A,Project A4
+SIM-005105,18-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Unit,Flat,465395,38.95,38.95,Studio,0,,,,2,2,Master Project A,Project A3
+SIM-005106,18-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Villa,Villa,1736464,213.91,213.91,4 B/R,1,,,,2,1,Master Project A,Project A4
+SIM-005107,24-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Villa,Villa,2555748,305.22,305.22,4 B/R,0,,,,1,2,Master Project A,Project A1
+SIM-005108,06-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,1735814,159.36,159.36,3 B/R,1,,,,2,2,Master Project A,Project A3
+SIM-005109,25-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Unit,Flat,1354626,125.39,125.39,2 B/R,0,,,,2,2,Master Project A,Project A2
+SIM-005110,29-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,939802,96.15,96.15,2 B/R,0,,,,2,2,Master Project A,Project A2
+SIM-005111,14-11-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,1415689,103.87,103.87,2 B/R,0,,,,1,1,Master Project A,Project A3
+SIM-005112,03-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,1187257,107.39,107.39,2 B/R,1,,,,1,1,Master Project A,Project A2
+SIM-005113,17-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Unit,Flat,901269,80.75,80.75,1 B/R,0,,,,1,1,Master Project A,Project A1
+SIM-005114,05-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Villa,Villa,1987208,272.76,272.76,4 B/R,0,,,,1,1,Master Project A,Project A1
+SIM-005115,15-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area A,Villa,Villa,1716803,147.75,147.75,3 B/R,1,,,,2,1,Master Project A,Project A1
+SIM-005116,24-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Unit,Flat,1564362,165.97,165.97,3 B/R,1,,,,1,1,Master Project A,Project A2
+SIM-005117,02-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area A,Villa,Villa,2551830,321.34,321.34,4 B/R,2,,,,1,1,Master Project A,Project A3
+SIM-005118,21-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area B,Unit,Flat,1239582,43.75,43.75,Studio,0,,,,1,1,Master Project B,Project B3
+SIM-005119,30-11-2026,Sales,Sale,Ready,Free Hold,Commercial,Area B,Unit,Office,935814,37.44,37.44,,0,,,,2,2,Master Project B,Project B3
+SIM-005120,17-11-2026,Gifts,Grant,Ready,Free Hold,Residential,Area B,Unit,Flat,1082020,47.76,47.76,Studio,0,,,,1,2,Master Project B,Project B3
+SIM-005121,08-11-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area B,Unit,Flat,1486673,75.17,75.17,1 B/R,0,,,,1,2,Master Project B,Project B2
+SIM-005122,25-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area B,Villa,Villa,8227538,428.08,428.08,5 B/R,0,,,,1,2,Master Project B,Project B2
+SIM-005123,24-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area B,Unit,Flat,1394044,59.29,59.29,1 B/R,2,,,,2,2,Master Project B,Project B1
+SIM-005124,10-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area B,Unit,Flat,2078775,102.69,102.69,2 B/R,2,,,,2,1,Master Project B,Project B4
+SIM-005125,04-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area B,Villa,Villa,5305477,352.1,352.1,4 B/R,0,,,,2,1,Master Project B,Project B3
+SIM-005126,07-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area B,Villa,Villa,4823094,216.08,216.08,3 B/R,2,,,,1,1,Master Project B,Project B4
+SIM-005127,03-11-2026,Sales,Sale,Ready,Free Hold,Commercial,Area B,Villa,Office,8177741,408.82,408.82,,2,,,,1,1,Master Project B,Project B2
+SIM-005128,03-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area B,Unit,Flat,2447328,107.1,107.1,2 B/R,0,,,,1,1,Master Project B,Project B3
+SIM-005129,10-11-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area B,Unit,Flat,841337,36.96,36.96,Studio,1,,,,2,2,Master Project B,Project B3
+SIM-005130,11-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area B,Unit,Flat,835716,36.33,36.33,Studio,1,,,,2,1,Master Project B,Project B1
+SIM-005131,23-11-2026,Sales,Sale,Off-Plan,Free Hold,Commercial,Area B,Villa,Office,5568162,275.42,275.42,,1,,,,2,1,Master Project B,Project B4
+SIM-005132,29-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area C,Unit,Flat,1809537,106.9,106.9,2 B/R,2,,,,1,2,Master Project C,Project C2
+SIM-005133,12-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area C,Unit,Flat,1076738,68.62,68.62,1 B/R,1,,,,1,2,Master Project C,Project C3
+SIM-005134,16-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area C,Villa,Villa,3924268,193.48,193.48,3 B/R,0,,,,2,2,Master Project C,Project C3
+SIM-005135,09-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area C,Villa,Villa,3364336,288.41,288.41,4 B/R,2,,,,1,2,Master Project C,Project C3
+SIM-005136,21-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area C,Unit,Flat,753400,34.94,34.94,Studio,1,,,,1,1,Master Project C,Project C2
+SIM-005137,06-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area C,Unit,Flat,2065495,98.9,98.9,2 B/R,2,,,,1,1,Master Project C,Project C4
+SIM-005138,29-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area C,Unit,Flat,2115945,113.65,113.65,2 B/R,1,,,,2,2,Master Project C,Project C1
+SIM-005139,29-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area C,Unit,Flat,1839615,97.79,97.79,2 B/R,0,,,,1,2,Master Project C,Project C3
+SIM-005140,11-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area D,Unit,Flat,1322623,66.06,66.06,1 B/R,0,,,,1,1,Master Project D,Project D3
+SIM-005141,16-11-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area D,Unit,Flat,680009,35.22,35.22,Studio,1,,,,2,2,Master Project D,Project D4
+SIM-005142,08-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Villa,Villa,3875810,242.63,242.63,3 B/R,2,,,,1,1,Master Project D,Project D4
+SIM-005143,28-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,1073128,60.18,60.18,1 B/R,0,,,,1,1,Master Project D,Project D2
+SIM-005144,23-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area D,Villa,Villa,2324042,193.88,193.88,3 B/R,1,,,,1,1,Master Project D,Project D2
+SIM-005145,06-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,1305367,66.12,66.12,1 B/R,2,,,,2,2,Master Project D,Project D4
+SIM-005146,16-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,669588,39.95,39.95,Studio,0,,,,1,2,Master Project D,Project D2
+SIM-005147,11-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area D,Unit,Flat,1597590,117.26,117.26,2 B/R,0,,,,1,2,Master Project D,Project D2
+SIM-005148,12-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,1199354,68.34,68.34,1 B/R,2,,,,2,2,Master Project D,Project D2
+SIM-005149,08-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,1245116,75.7,75.7,1 B/R,0,,,,2,1,Master Project D,Project D1
+SIM-005150,09-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area D,Villa,Villa,2626851,227.54,227.54,3 B/R,1,,,,1,2,Master Project D,Project D1
+SIM-005151,30-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area D,Unit,Flat,1843944,124.51,124.51,2 B/R,0,,,,1,2,Master Project D,Project D3
+SIM-005152,01-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,2922578,162.36,162.36,2 B/R,2,,,,2,1,Master Project D,Project D4
+SIM-005153,25-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,888970,39.98,39.98,Studio,1,,,,1,2,Master Project D,Project D2
+SIM-005154,24-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,3057319,180.3,180.3,3 B/R,2,,,,1,2,Master Project D,Project D1
+SIM-005155,05-11-2026,Sales,Sale,Ready,Free Hold,Commercial,Area D,Unit,Office,1764535,107.35,107.35,,2,,,,2,2,Master Project D,Project D2
+SIM-005156,30-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,1800148,108.82,108.82,2 B/R,2,,,,2,2,Master Project D,Project D1
+SIM-005157,26-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,931471,43.46,43.46,Studio,2,,,,1,2,Master Project D,Project D3
+SIM-005158,19-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area D,Unit,Flat,1649109,84.84,84.84,1 B/R,1,,,,2,1,Master Project D,Project D1
+SIM-005159,24-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area D,Unit,Flat,1785891,127.38,127.38,3 B/R,2,,,,2,1,Master Project D,Project D3
+SIM-005160,18-11-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area E,Unit,Flat,2165991,191.11,191.11,3 B/R,2,,,,1,1,Master Project E,Project E4
+SIM-005161,14-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,2667981,171.26,171.26,3 B/R,2,,,,2,2,Master Project E,Project E3
+SIM-005162,13-11-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1613155,94.71,94.71,2 B/R,0,,,,2,2,Master Project E,Project E3
+SIM-005163,04-11-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1191808,64.3,64.3,1 B/R,1,,,,2,2,Master Project E,Project E2
+SIM-005164,23-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1448803,98.13,98.13,2 B/R,1,,,,1,2,Master Project E,Project E2
+SIM-005165,15-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1163434,72.0,72.0,1 B/R,0,,,,2,1,Master Project E,Project E2
+SIM-005166,22-11-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1991194,134.56,134.56,2 B/R,0,,,,1,1,Master Project E,Project E1
+SIM-005167,20-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,2039955,156.62,156.62,3 B/R,2,,,,2,2,Master Project E,Project E4
+SIM-005168,03-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area E,Villa,Villa,2672261,214.61,214.61,3 B/R,2,,,,2,2,Master Project E,Project E2
+SIM-005169,21-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area E,Unit,Flat,948553,61.96,61.96,1 B/R,1,,,,2,1,Master Project E,Project E1
+SIM-005170,02-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1258900,72.49,72.49,1 B/R,1,,,,1,2,Master Project E,Project E1
+SIM-005171,20-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1285070,84.16,84.16,1 B/R,2,,,,1,2,Master Project E,Project E2
+SIM-005172,28-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1875277,126.86,126.86,2 B/R,2,,,,2,2,Master Project E,Project E4
+SIM-005173,22-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,2200745,148.43,148.43,3 B/R,1,,,,2,1,Master Project E,Project E4
+SIM-005174,25-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Villa,Villa,2245588,199.45,199.45,3 B/R,0,,,,1,1,Master Project E,Project E4
+SIM-005175,02-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential, Area E ,Unit,Flat,757695,40.97,40.97,Studio,2,,,,1,1,Master Project E,Project E2
+SIM-005176,14-11-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,864573,47.52,47.52,Studio,1,,,,2,2,Master Project E,Project E2
+SIM-005177,27-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area E,Villa,Villa,3574796,303.58,303.58,4 B/R,0,,,,2,1,Master Project E,Project E3
+SIM-005178,27-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1248277,74.69,74.69,1 B/R,2,,,,1,2,Master Project E,Project E2
+SIM-005179,08-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,703841,38.09,38.09,Studio,2,,,,2,1,Master Project E,Project E3
+SIM-005180,05-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,624487,32.25,32.25,Studio,1,,,,1,1,Master Project E,Project E4
+SIM-005181,04-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1646697,150.88,150.88,3 B/R,2,,,,2,2,Master Project E,Project E4
+SIM-005182,28-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1112738,77.54,77.54,1 B/R,1,,,,2,1,Master Project E,Project E1
+SIM-005183,12-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1536348,99.14,99.14,2 B/R,1,,,,2,1,Master Project E,Project E1
+SIM-005184,14-11-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area E,Unit,Flat,1254741,74.33,74.33,1 B/R,2,,,,1,2,Master Project E,Project E4
+SIM-005185,01-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1832697,96.19,96.19,2 B/R,1,,,,2,1,Master Project E,Project E3
+SIM-005186,28-11-2026,Gifts,Grant,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,573434,40.03,40.03,Studio,1,,,,2,1,Master Project E,Project E2
+SIM-005187,29-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,916883,40.16,40.16,Studio,2,,,,1,2,Master Project E,Project E2
+SIM-005188,24-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1145816,74.02,74.02,1 B/R,0,,,,1,1,Master Project E,Project E3
+SIM-005189,14-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1663523,100.54,100.54,2 B/R,0,,,,2,1,Master Project E,Project E2
+SIM-005190,06-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area E,Unit,Flat,1221119,75.95,75.95,1 B/R,1,,,,2,1,Master Project E,Project E2
+SIM-005191,20-11-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1239525,100.69,100.69,2 B/R,2,,,,2,2,Master Project E,Project E4
+SIM-005192,18-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1646824,109.05,109.05,2 B/R,0,,,,2,2,Master Project E,Project E2
+SIM-005193,15-11-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1115669,79.53,79.53,2 B/R,1,,,,2,2,Master Project E,Project E3
+SIM-005194,08-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1240069,96.47,96.47,2 B/R,1,,,,2,2,Master Project E,Project E4
+SIM-005195,30-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,2711480,178.84,178.84,3 B/R,2,,,,1,1,Master Project E,Project E4
+SIM-005196,20-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area E,Unit,Flat,1185970,78.2,78.2,1 B/R,2,,,,1,2,Master Project E,Project E2
+SIM-005197,14-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area E,Unit,Flat,691956,43.35,43.35,Studio,0,,,,1,2,Master Project E,Project E1
+SIM-005198,07-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1490537,75.12,75.12,1 B/R,1,,,,2,1,Master Project E,Project E3
+SIM-005199,07-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area E,Unit,Flat,1621302,110.76,110.76,2 B/R,0,,,,1,2,Master Project E,Project E2
+SIM-005200,11-11-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area E,Unit,Flat,1066022,60.02,60.02,1 B/R,2,,,,2,1,Master Project E,Project E4
+SIM-005201,07-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area E,Villa,Villa,4367745,385.55,385.55,5 B/R,0,,,,2,2,Master Project E,Project E2
+SIM-005202,11-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,1624037,122.66,122.66,2 B/R,2,,,,2,2,Master Project F,Project F3
+SIM-005203,11-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,534956,35.74,35.74,Studio,1,,,,1,2,Master Project F,Project F4
+SIM-005204,15-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,1588517,112.59,112.59,2 B/R,2,,,,1,1,Master Project F,Project F1
+SIM-005205,06-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,2927985,290.61,290.61,4 B/R,1,,,,1,1,Master Project F,Project F2
+SIM-005206,05-11-2026,Sales,Sale,Ready,Free Hold,Commercial,Area F,Unit,Office,2184335,170.89,170.89,,1,,,,2,2,Master Project F,Project F1
+SIM-005207,30-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,2598540,195.46,195.46,3 B/R,2,,,,2,2,Master Project F,Project F3
+SIM-005208,03-11-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,3417353,336.5,336.5,4 B/R,2,,,,1,2,Master Project F,Project F3
+SIM-005209,27-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,2066663,183.5,183.5,3 B/R,1,,,,1,2,Master Project F,Project F4
+SIM-005210,22-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Villa,Villa,2140349,193.95,193.95,3 B/R,1,,,,1,1,Master Project F,Project F1
+SIM-005211,08-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,1696551,122.58,122.58,2 B/R,0,,,,2,1,Master Project F,Project F2
+SIM-005212,15-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,AREA F,Unit,Flat,1919680,126.33,126.33,2 B/R,0,,,,1,2,Master Project F,Project F2
+SIM-005213,22-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,1626974,127.97,127.97,2 B/R,1,,,,2,2,Master Project F,Project F4
+SIM-005214,01-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,2601006,211.63,211.63,3 B/R,1,,,,1,2,Master Project F,Project F4
+SIM-005215,09-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,3993222,424.87,424.87,5 B/R,2,,,,2,2,Master Project F,Project F3
+SIM-005216,16-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,1302863,90.13,90.13,1 B/R,2,,,,2,2,Master Project F,Project F2
+SIM-005217,15-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,1280706,99.87,99.87,2 B/R,0,,,,2,1,Master Project F,Project F2
+SIM-005218,03-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,580733,41.49,41.49,Studio,0,,,,1,2,Master Project F,Project F3
+SIM-005219,05-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,1535527,100.31,100.31,2 B/R,1,,,,2,2,Master Project F,Project F1
+SIM-005220,03-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,884429,63.18,63.18,1 B/R,2,,,,2,1,Master Project F,Project F2
+SIM-005221,04-11-2026,Sales,Sale,Ready,Free Hold,Residential, Area F ,Unit,Flat,859935,57.1,57.1,1 B/R,2,,,,1,2,Master Project F,Project F1
+SIM-005222,29-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,1212866,74.87,74.87,1 B/R,1,,,,1,1,Master Project F,Project F2
+SIM-005223,27-11-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,AREA F,Unit,Flat,1376348,101.06,101.06,2 B/R,2,,,,2,2,Master Project F,Project F4
+SIM-005224,24-11-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,AREA F,Unit,Flat,1366789,76.68,76.68,1 B/R,0,,,,1,2,Master Project F,Project F3
+SIM-005225,23-11-2026,Gifts,Grant,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,1999707,151.67,151.67,3 B/R,2,,,,1,1,Master Project F,Project F4
+SIM-005226,16-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,1073006,72.61,72.61,1 B/R,1,,,,1,1,Master Project F,Project F4
+SIM-005227,20-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,2384590,209.27,209.27,3 B/R,0,,,,2,1,Master Project F,Project F3
+SIM-005228,08-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,2033174,145.86,145.86,3 B/R,1,,,,2,1,Master Project F,Project F4
+SIM-005229,16-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,1406976,105.42,105.42,2 B/R,0,,,,1,1,Master Project F,Project F4
+SIM-005230,01-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,2805412,257.05,257.05,4 B/R,2,,,,1,1,Master Project F,Project F3
+SIM-005231,18-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Unit,Flat,698893,42.77,42.77,Studio,0,,,,2,2,Master Project F,Project F3
+SIM-005232,16-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,1376791,95.03,95.03,2 B/R,2,,,,2,1,Master Project F,Project F4
+SIM-005233,22-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area F,Unit,Flat,541886,36.28,36.28,Studio,1,,,,2,2,Master Project F,Project F4
+SIM-005234,28-11-2026,Sales,Sale,Off-Plan,Free Hold,Commercial,Area F,Unit,Office,2062133,135.82,135.82,,0,,,,2,1,Master Project F,Project F1
+SIM-005235,13-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area F,Villa,Villa,2286965,181.57,181.57,3 B/R,0,,,,2,1,Master Project F,Project F3
+SIM-005236,03-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Unit,Flat,1854019,105.06,105.06,2 B/R,0,,,,1,2,Master Project G,Project G3
+SIM-005237,23-11-2026,Sales,Sale,Off-Plan,Free Hold,Commercial,Area G,Unit,Office,3616210,184.72,184.72,,1,,,,1,2,Master Project G,Project G4
+SIM-005238,21-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Unit,Flat,1350767,88.64,88.64,2 B/R,2,,,,2,1,Master Project G,Project G1
+SIM-005239,20-11-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,1370235,71.89,71.89,1 B/R,1,,,,2,1,Master Project G,Project G3
+SIM-005240,24-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,3326305,173.74,173.74,3 B/R,2,,,,2,1,Master Project G,Project G3
+SIM-005241,14-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Unit,Flat,1779851,97.07,97.07,2 B/R,0,,,,2,2,Master Project G,Project G2
+SIM-005242,08-11-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential, Area G ,Unit,Flat,1434240,66.56,66.56,1 B/R,0,,,,1,1,Master Project G,Project G2
+SIM-005243,21-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Villa,Villa,5823977,387.18,387.18,5 B/R,1,,,,1,1,Master Project G,Project G2
+SIM-005244,30-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Villa,Villa,3930648,263.22,263.22,4 B/R,0,,,,1,2,Master Project G,Project G2
+SIM-005245,21-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,1572403,65.85,65.85,1 B/R,1,,,,1,2,Master Project G,Project G2
+SIM-005246,03-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,1318161,58.87,58.87,1 B/R,0,,,,2,2,Master Project G,Project G1
+SIM-005247,29-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,3144681,147.6,147.6,3 B/R,2,,,,2,2,Master Project G,Project G2
+SIM-005248,15-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Unit,Flat,3160030,167.86,167.86,3 B/R,0,,,,1,2,Master Project G,Project G1
+SIM-005249,23-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Villa,Villa,6527288,341.27,341.27,4 B/R,1,,,,1,1,Master Project G,Project G3
+SIM-005250,28-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,968337,38.42,38.42,Studio,2,,,,2,2,Master Project G,Project G3
+SIM-005251,17-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Unit,Flat,1523030,74.81,74.81,1 B/R,1,,,,1,2,Master Project G,Project G4
+SIM-005252,04-11-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area G,Unit,Flat,1380809,69.82,69.82,1 B/R,2,,,,1,2,Master Project G,Project G1
+SIM-005253,24-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Unit,Flat,1527200,75.65,75.65,1 B/R,1,,,,2,1,Master Project G,Project G4
+SIM-005254,18-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Villa,Villa,3795580,281.95,281.95,4 B/R,1,,,,2,2,Master Project G,Project G1
+SIM-005255,02-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Villa,Villa,6105321,447.03,447.03,5 B/R,2,,,,2,2,Master Project G,Project G4
+SIM-005256,25-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,1077559,62.48,62.48,1 B/R,0,,,,2,2,Master Project G,Project G1
+SIM-005257,13-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,1445370,71.82,71.82,1 B/R,1,,,,1,1,Master Project G,Project G3
+SIM-005258,08-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,2429204,111.51,111.51,2 B/R,1,,,,1,2,Master Project G,Project G1
+SIM-005259,15-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,3181088,153.63,153.63,3 B/R,1,,,,2,1,Master Project G,Project G1
+SIM-005260,01-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area G,Unit,Flat,1860668,111.8,111.8,2 B/R,1,,,,1,2,Master Project G,Project G1
+SIM-005261,18-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area G,Unit,Flat,1488395,74.83,74.83,1 B/R,2,,,,1,1,Master Project G,Project G1
+SIM-005262,27-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1037969,110.41,110.41,2 B/R,1,,,,1,1,Master Project H,Project H3
+SIM-005263,06-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1450442,152.67,152.67,3 B/R,1,,,,1,2,Master Project H,Project H4
+SIM-005264,07-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1092212,135.94,135.94,3 B/R,0,,,,1,1,Master Project H,Project H4
+SIM-005265,04-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,1129751,127.57,127.57,2 B/R,0,,,,2,1,Master Project H,Project H2
+SIM-005266,12-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1675670,136.47,136.47,2 B/R,1,,,,2,1,Master Project H,Project H1
+SIM-005267,23-11-2026,Sales,Sale,Ready,Free Hold,Residential,AREA H,Unit,Flat,968705,112.85,112.85,2 B/R,2,,,,1,2,Master Project H,Project H4
+SIM-005268,28-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,1500308,133.44,133.44,2 B/R,1,,,,2,1,Master Project H,Project H4
+SIM-005269,02-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1079477,119.71,119.71,2 B/R,0,,,,2,2,Master Project H,Project H1
+SIM-005270,23-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Villa,Villa,1613899,178.5,178.5,3 B/R,2,,,,2,2,Master Project H,Project H3
+SIM-005271,20-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Villa,Villa,1589120,177.8,177.8,3 B/R,1,,,,1,1,Master Project H,Project H3
+SIM-005272,18-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1040245,102.04,102.04,2 B/R,2,,,,2,2,Master Project H,Project H2
+SIM-005273,08-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1202535,104.76,104.76,2 B/R,1,,,,1,2,Master Project H,Project H1
+SIM-005274,08-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1514674,159.94,159.94,3 B/R,2,,,,2,1,Master Project H,Project H1
+SIM-005275,15-11-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area H,Unit,Flat,940594,77.65,77.65,1 B/R,0,,,,2,2,Master Project H,Project H1
+SIM-005276,28-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1223456,108.02,108.02,2 B/R,0,,,,1,1,Master Project H,Project H3
+SIM-005277,12-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,1093495,98.4,98.4,2 B/R,0,,,,1,2,Master Project H,Project H3
+SIM-005278,16-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,1657991,138.1,138.1,2 B/R,0,,,,1,2,Master Project H,Project H2
+SIM-005279,18-11-2026,Gifts,Grant,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,1551908,150.44,150.44,3 B/R,2,,,,2,2,Master Project H,Project H1
+SIM-005280,27-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1420844,128.77,128.77,2 B/R,2,,,,2,2,Master Project H,Project H1
+SIM-005281,03-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,1067374,105.5,105.5,2 B/R,2,,,,1,1,Master Project H,Project H3
+SIM-005282,25-11-2026,Sales,Sale,Ready,Free Hold,Residential, Area H ,Unit,Flat,1339676,118.68,118.68,2 B/R,1,,,,1,2,Master Project H,Project H1
+SIM-005283,16-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,738848,77.07,77.07,1 B/R,1,,,,1,2,Master Project H,Project H4
+SIM-005284,13-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1626227,173.32,173.32,3 B/R,1,,,,1,2,Master Project H,Project H4
+SIM-005285,17-11-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Commercial,Area H,Unit,Office,419367,38.04,38.04,,2,,,,1,1,Master Project H,Project H2
+SIM-005286,29-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1270100,129.89,129.89,2 B/R,1,,,,2,1,Master Project H,Project H3
+SIM-005287,20-11-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area H,Unit,Flat,902038,81.95,81.95,2 B/R,0,,,,1,2,Master Project H,Project H4
+SIM-005288,21-11-2026,Sales,Sale,Ready,Free Hold,Commercial,Area H,Unit,Office,420317,36.18,36.18,,0,,,,2,1,Master Project H,Project H2
+SIM-005289,05-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,972544,72.33,72.33,1 B/R,0,,,,1,2,Master Project H,Project H4
+SIM-005290,03-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,997750,99.23,99.23,2 B/R,1,,,,2,2,Master Project H,Project H2
+SIM-005291,22-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,1140531,94.15,94.15,1 B/R,2,,,,1,1,Master Project H,Project H1
+SIM-005292,18-11-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area H,Unit,Flat,778102,61.68,61.68,1 B/R,0,,,,1,1,Master Project H,Project H4
+SIM-005293,09-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential, Area H ,Unit,Flat,1434387,109.41,109.41,2 B/R,2,,,,1,2,Master Project H,Project H1
+SIM-005294,18-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1453171,138.64,138.64,2 B/R,1,,,,2,1,Master Project H,Project H2
+SIM-005295,17-11-2026,Sales,Sale,Ready,Free Hold,Commercial,AREA H,Unit,Office,770273,66.73,66.73,,1,,,,1,1,Master Project H,Project H3
+SIM-005296,17-11-2026,Sales,Sale,Ready,Free Hold,Residential,AREA H,Unit,Flat,1854442,184.63,184.63,3 B/R,2,,,,2,2,Master Project H,Project H1
+SIM-005297,03-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1032351,102.52,102.52,2 B/R,1,,,,1,2,Master Project H,Project H4
+SIM-005298,12-11-2026,Sales,Sale,Off-Plan,Free Hold,Commercial,Area H,Unit,Office,1426078,142.76,142.76,,1,,,,1,1,Master Project H,Project H3
+SIM-005299,25-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1208002,116.46,116.46,2 B/R,1,,,,2,1,Master Project H,Project H4
+SIM-005300,05-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area H,Unit,Flat,1587334,153.46,153.46,3 B/R,1,,,,2,1,Master Project H,Project H3
+SIM-005301,07-11-2026,Gifts,Grant,Ready,Free Hold,Residential,Area H,Unit,Flat,1173625,111.83,111.83,2 B/R,1,,,,2,2,Master Project H,Project H2
+SIM-005302,16-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area I,Unit,Flat,1987916,66.77,66.77,1 B/R,0,,,,2,2,Master Project I,Project I1
+SIM-005303,19-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area I,Unit,Flat,3001809,115.51,115.51,2 B/R,2,,,,2,2,Master Project I,Project I2
+SIM-005304,04-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area I,Unit,Flat,1314428,40.42,40.42,Studio,1,,,,2,1,Master Project I,Project I1
+SIM-005305,29-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area I,Unit,Flat,2407972,106.66,106.66,2 B/R,0,,,,2,1,Master Project I,Project I4
+SIM-005306,04-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area I,Unit,Flat,2624894,110.26,110.26,2 B/R,0,,,,1,1,Master Project I,Project I4
+SIM-005307,26-11-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area I,Unit,Flat,2439367,110.76,110.76,2 B/R,0,,,,1,2,Master Project I,Project I4
+SIM-005308,22-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area I,Unit,Flat,1329894,39.59,39.59,Studio,1,,,,2,2,Master Project I,Project I2
+SIM-005309,22-11-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area I,Unit,Flat,1583619,65.7,65.7,1 B/R,2,,,,2,2,Master Project I,Project I2
+SIM-005310,07-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area I,Unit,Flat,1727317,58.42,58.42,1 B/R,1,,,,1,1,Master Project I,Project I4
+SIM-005311,03-11-2026,Gifts,Grant,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,862478,73.01,73.01,1 B/R,1,,,,2,2,Master Project J,Project J2
+SIM-005312,10-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,946933,64.15,64.15,1 B/R,0,,,,2,2,Master Project J,Project J2
+SIM-005313,26-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1260171,92.87,92.87,2 B/R,1,,,,2,2,Master Project J,Project J4
+SIM-005314,14-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1798874,130.55,130.55,2 B/R,0,,,,1,1,Master Project J,Project J2
+SIM-005315,07-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,AREA J,Villa,Villa,3437196,440.8,440.8,5 B/R,1,,,,2,1,Master Project J,Project J3
+SIM-005316,25-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1200834,107.15,107.15,2 B/R,0,,,,2,2,Master Project J,Project J1
+SIM-005317,13-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Unit,Flat,1133173,79.74,79.74,1 B/R,0,,,,2,1,Master Project J,Project J3
+SIM-005318,22-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Villa,Villa,3771815,357.36,357.36,5 B/R,2,,,,2,1,Master Project J,Project J2
+SIM-005319,04-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,2358396,162.94,162.94,3 B/R,2,,,,1,2,Master Project J,Project J1
+SIM-005320,23-11-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area J,Unit,Flat,984508,77.07,77.07,1 B/R,2,,,,2,1,Master Project J,Project J3
+SIM-005321,22-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Villa,Villa,2881857,238.12,238.12,3 B/R,0,,,,2,1,Master Project J,Project J3
+SIM-005322,04-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,966446,65.23,65.23,1 B/R,2,,,,1,2,Master Project J,Project J2
+SIM-005323,10-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,998363,77.73,77.73,1 B/R,1,,,,1,2,Master Project J,Project J3
+SIM-005324,02-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,674173,44.8,44.8,Studio,2,,,,2,1,Master Project J,Project J1
+SIM-005325,19-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Villa,Villa,2957949,264.24,264.24,4 B/R,0,,,,2,2,Master Project J,Project J4
+SIM-005326,05-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Villa,Villa,1894585,219.44,219.44,3 B/R,2,,,,2,1,Master Project J,Project J4
+SIM-005327,09-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential, Area J ,Unit,Flat,778679,59.35,59.35,1 B/R,0,,,,2,1,Master Project J,Project J4
+SIM-005328,22-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1541677,123.56,123.56,2 B/R,2,,,,1,2,Master Project J,Project J4
+SIM-005329,09-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Unit,Flat,1248600,101.92,101.92,2 B/R,2,,,,1,2,Master Project J,Project J3
+SIM-005330,19-11-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,815944,66.22,66.22,1 B/R,0,,,,1,1,Master Project J,Project J4
+SIM-005331,03-11-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Commercial,Area J,Villa,Office,1523824,142.28,142.28,,2,,,,1,2,Master Project J,Project J4
+SIM-005332,20-11-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Commercial,Area J,Villa,Office,1553841,145.16,145.16,,0,,,,1,1,Master Project J,Project J2
+SIM-005333,20-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,2011284,163.17,163.17,3 B/R,1,,,,2,1,Master Project J,Project J4
+SIM-005334,14-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,974938,63.34,63.34,1 B/R,2,,,,2,2,Master Project J,Project J1
+SIM-005335,30-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1376419,113.99,113.99,2 B/R,0,,,,2,2,Master Project J,Project J4
+SIM-005336,10-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1025845,67.07,67.07,1 B/R,2,,,,2,2,Master Project J,Project J1
+SIM-005337,15-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1796211,109.67,109.67,2 B/R,1,,,,2,2,Master Project J,Project J1
+SIM-005338,24-11-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area J,Villa,Villa,4272768,478.52,478.52,5 B/R,2,,,,1,1,Master Project J,Project J2
+SIM-005339,11-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1972972,141.72,141.72,2 B/R,0,,,,1,2,Master Project J,Project J4
+SIM-005340,23-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Unit,Flat,1967401,150.35,150.35,3 B/R,2,,,,1,2,Master Project J,Project J1
+SIM-005341,19-11-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area J,Unit,Flat,1333279,107.92,107.92,2 B/R,0,,,,2,2,Master Project J,Project J4
+SIM-005342,27-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,976614,75.01,75.01,1 B/R,0,,,,1,2,Master Project J,Project J4
+SIM-005343,04-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,855284,64.44,64.44,1 B/R,2,,,,1,1,Master Project J,Project J4
+SIM-005344,28-11-2026,Mortgage,Mortgage Registration,Ready,Free Hold,Residential,Area J,Unit,Flat,872820,78.19,78.19,1 B/R,2,,,,2,1,Master Project J,Project J1
+SIM-005345,03-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Unit,Flat,1230083,101.42,101.42,2 B/R,0,,,,1,1,Master Project J,Project J4
+SIM-005346,28-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,1865019,136.08,136.08,2 B/R,1,,,,1,2,Master Project J,Project J1
+SIM-005347,07-11-2026,Sales,Sale,Off-Plan,Free Hold,Residential,Area J,Unit,Flat,444228,32.82,32.82,Studio,1,,,,2,1,Master Project J,Project J2
+SIM-005348,13-11-2026,Sales,Sale,Ready,Free Hold,Residential,Area J,Villa,Villa,4294943,429.17,429.17,5 B/R,1,,,,2,1,Master Project J,Project J3
+SIM-005349,29-11-2026,Mortgage,Mortgage Registration,Off-Plan,Free Hold,Residential,Area J,Villa,Villa,2388963,250.4,250.4,4 B/R,2,,,,1,2,Master Project J,Project J3

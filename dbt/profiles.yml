@@ -1,0 +1,7 @@
+property_pipeline:
+  target: duckdb
+  outputs:
+    duckdb:
+      type: duckdb
+      path: "{{ env_var('WAREHOUSE_PATH', '../warehouse/sample.duckdb') }}"
+      threads: 4

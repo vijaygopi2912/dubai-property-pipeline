@@ -1,0 +1,38 @@
+version: 2
+models:
+  - name: mart_sales
+    description: One row per home sale. Feeds the Power BI measures that need individual sales.
+    columns:
+      - name: transaction_number
+        data_tests: [unique, not_null]
+      - name: area
+        data_tests:
+          - relationships: {arguments: {to: ref('mart_area_growth'), field: area}}
+  - name: mart_area_growth
+    description: One row per area, comparing the latest 12 full months with the 12 months before.
+    columns:
+      - name: area
+        data_tests: [unique, not_null]
+      - name: median_price_current
+        description: Middle price per sq.m of all home sales. Moves when prices move or when the mix of homes moves.
+      - name: like_for_like_price_change
+        description: Price change of the same types of homes, weighted by last year's sales value.
+      - name: sales_count_change
+        description: Change in the number of home sales.
+      - name: value_change
+        description: Change in the total AED value of home sales.
+      - name: volume_effect_aed
+        description: Extra sales multiplied by last year's average sale value.
+      - name: price_effect_aed
+        description: This year's sales at last year's average value, multiplied by the like-for-like price change.
+      - name: mix_effect_aed
+        description: The rest of the change. Homes sold were larger, smaller or of a different type.
+      - name: main_driver
+        description: The largest of the three effects, for areas where sales value grew.
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [more sales, higher prices, different homes sold, not growing, too few sales to say]
+      - name: has_few_sales
+        description: True below 60 sales in either year, or when under half of last year's value can be compared.
+        data_tests: [not_null]
