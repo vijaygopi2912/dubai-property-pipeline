@@ -1,0 +1,17 @@
+# One small Airflow for a laptop. "standalone" keeps everything in one container: fine for
+# learning, not how a company would host it.
+name: dubai-property-pipeline
+services:
+  airflow:
+    build: .
+    command: standalone
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/project/dags
+      # No login page. Safe only because the port below is open to this laptop alone.
+      AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_ALL_ADMINS: "true"
+      PYTHONDONTWRITEBYTECODE: "1"
+    ports:
+      - "127.0.0.1:8090:8080"
+    volumes:
+      - .:/opt/project

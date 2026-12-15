@@ -1,0 +1,20 @@
+name: pipeline
+on: [push, pull_request]
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Build the sample (all dbt models and tests)
+        run: python pipeline.py run
+      - name: Published files match the committed ones
+        run: git diff --exit-code outputs/sample
+      - name: The bad file must be refused
+        run: if python pipeline.py run --source data/bad; then exit 1; fi
+      - name: Incremental loading and quality gates
+        run: pytest -q

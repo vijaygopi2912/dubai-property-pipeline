@@ -1,0 +1,16 @@
+version: 2
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: landing
+        description: The new files only, exactly as received, every column as text. Filled by pipeline.py.
+models:
+  - name: stg_transactions
+    description: New rows with tidy names, dates and numbers. Must pass every test before it is merged.
+    columns:
+      - name: transaction_number
+        data_tests: [not_null]
+      - name: transaction_date
+        description: Empty when the text is not a day-month-year or year-month-day date.
+        data_tests: [not_null]

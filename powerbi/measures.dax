@@ -1,0 +1,30 @@
+// Measures for the two-page dashboard. Create each one in Power BI Desktop: Home > New measure.
+// Tables: mart_sales (one row per home sale) and mart_area_growth (one row per area).
+// "Latest" is the latest 12 full months. "Before" is the 12 months before that.
+
+Sales Latest = CALCULATE ( COUNTROWS ( mart_sales ), mart_sales[period] = "current" )
+
+Sales Before = CALCULATE ( COUNTROWS ( mart_sales ), mart_sales[period] = "previous" )
+
+Sales Count Change % = DIVIDE ( [Sales Latest] - [Sales Before], [Sales Before] )
+
+Sales Value Latest = CALCULATE ( SUM ( mart_sales[amount_aed] ), mart_sales[period] = "current" )
+
+Sales Value Before = CALCULATE ( SUM ( mart_sales[amount_aed] ), mart_sales[period] = "previous" )
+
+Sales Value Change % = DIVIDE ( [Sales Value Latest] - [Sales Value Before], [Sales Value Before] )
+
+Median Price per sqm = MEDIAN ( mart_sales[price_per_sqm] )
+
+Volume Effect = SUM ( mart_area_growth[volume_effect_aed] )
+
+Price Effect = SUM ( mart_area_growth[price_effect_aed] )
+
+Mix Effect = SUM ( mart_area_growth[mix_effect_aed] )
+
+// A like-for-like change cannot be added up across areas, so it shows for one area at a time.
+Like-for-like Price Change % =
+IF (
+    HASONEVALUE ( mart_area_growth[area] ),
+    SELECTEDVALUE ( mart_area_growth[like_for_like_price_change] )
+)

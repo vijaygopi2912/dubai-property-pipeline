@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+warehouse/
+alerts/
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+dbt/.user.yml
+# Real DLD files and anything built from them stay on this laptop (see docs/real-data-guide.md)
+data/real/*
+!data/real/.gitkeep
+outputs/real/
+PR_DESCRIPTION.md

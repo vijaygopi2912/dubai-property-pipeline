@@ -1,0 +1,12 @@
+# EXAMPLE ONLY. This has not been run on BigQuery. See docs/bigquery-guide.md.
+property_pipeline:
+  target: bigquery
+  outputs:
+    bigquery:
+      type: bigquery
+      method: oauth                 # uses your own Google login; no key file to leak
+      project: "{{ env_var('GCP_PROJECT') }}"
+      dataset: "{{ env_var('BQ_DATASET') }}"
+      location: "{{ env_var('BQ_LOCATION') }}"
+      threads: 4
+      maximum_bytes_billed: 1000000000   # stops any query that would read more than 1 GB
