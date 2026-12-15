@@ -34,6 +34,7 @@ That is the pipeline doing its job. Open the newest file in `alerts/`.
 | Alert says | What it means | What to do |
 |---|---|---|
 | `missing columns` | The file spells a column name differently | Add that spelling to `COLUMNS` at the top of `pipeline.py` |
+| `must stay apart` | A file with SIMULATED in its name is in a real folder, or the other way round | Move the file |
 | `no_duplicates_within_a_file` | One transaction number on several rows | Look at the rows. If one deal can cover several homes, the key needs to change to number plus property |
 | `no_impossible_sales` | Price or size is zero, negative or unreadable, or the date is in the future | Check the rows with the source. Do not just delete them |
 | `sales_have_an_area` | A sale has no area | Check the row with the source |
