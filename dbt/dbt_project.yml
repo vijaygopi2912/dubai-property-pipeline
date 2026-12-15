@@ -1,0 +1,18 @@
+name: property_pipeline
+version: "1.0"
+profile: property_pipeline
+model-paths: [models]
+test-paths: [tests]
+macro-paths: [macros]
+flags:
+  send_anonymous_usage_stats: false
+vars:
+  as_of_date: "2026-12-15"     # "today" for the freshness test; pipeline.py always sets it
+  max_age_days: 45             # newest sale may be at most this old
+  min_segment_sales: 5         # sales needed in both years to compare a type of home
+  min_area_sales: 60           # fewer sales than this in either year is flagged
+models:
+  property_pipeline:
+    staging: {+materialized: view}
+    core: {+materialized: table}
+    marts: {+materialized: table}
