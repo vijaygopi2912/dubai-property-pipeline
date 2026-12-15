@@ -1,49 +1,45 @@
-# Build the two-page Power BI dashboard
+# Property Monitor: dashboard guide
 
-The finished dashboard is [dubai_property.pbix](dubai_property.pbix). To refresh it on another computer, choose **Transform data > Edit parameters** and set `DataFolder` to your own copy of `outputs\sample`. The steps below rebuild it by hand. Use the check numbers as you go.
+Three pages on what moved property sales. All areas and sales are invented.
 
-## 1. Load the data
+## Use it
 
-1. Open Power BI Desktop. Choose **Get data > Text/CSV**.
-2. Load `outputs/sample/mart_area_growth.csv`, then `outputs/sample/mart_sales.csv`.
-3. Check the types: dates are Date, amounts and changes are Decimal, `area` is Text.
+1. Download [dubai_property.pbix](dubai_property.pbix) and open it in Power BI Desktop (free, Windows). The data is already inside.
+2. Change pages with the menu on the left. In Power BI Desktop, hold **Ctrl** while you click a menu or clear button. Option boxes need only a plain click.
+3. Click several options in a box to combine them. Click one again to remove it. **Clear all choices** resets the page.
 
-## 2. Connect the tables
+## Pages
 
-In **Model view**, drag `mart_area_growth[area]` onto `mart_sales[area]`. It should be one-to-many, with a single filter direction from areas to sales.
+| Page | Question it answers | What you can click |
+|---|---|---|
+| Market overview | Did sales grow because of more sales, higher prices or different homes? | Pick one or more areas |
+| Area explorer | What changed in one area? | Pick one area |
+| Price checker | What does a home like this sell for? | Pick type, size, status and area. A note says if there are too few sales to trust |
+
+## Check your numbers
+
+With nothing chosen, you should see:
+
+| Number | Should show |
+|---|---|
+| Sales value, AED | 4,086.8M, up 32.9% |
+| Homes sold | 2,452, up 32.5% |
+| Areas growing | 10 of 10 |
+| Area F: number of sales / prices / mix, AED | +211.9M / +10.6M / +38.1M |
+| Typical price of all homes, AED | 1.41M |
+
+## Refresh it on another computer
+
+Choose **Transform data > Edit parameters**, set `DataFolder` to your own copy of `outputs\sample`, then press **Refresh**.
+
+## How it is built
 
 ```mermaid
 erDiagram
     mart_area_growth ||--o{ mart_sales : "area"
 ```
 
-## 3. Add the measures
-
-Create each measure in `measures.dax`. Format the ones ending in `%` as percentages.
-
-Put `Sales Latest`, `Sales Before` and `Sales Value Change %` on cards with no filters. They should show **2,452**, **1,850** and **+32.9%**. If not, check the relationship and the column types.
-
-## 4. Page 1: Where is growth coming from?
-
-| Visual | Fields |
-|---|---|
-| 3 cards | Sales Value Change %, Sales Count Change %, Sales Value Latest |
-| Stacked bar, sorted by total | Axis `mart_area_growth[area]`; values Volume Effect, Price Effect, Mix Effect |
-| Table | area, main_driver, has_few_sales, Like-for-like Price Change % |
-
-Title: the finding, for example "More sales, not higher prices, drove growth in 9 of 10 areas".
-
-## 5. Page 2: One area up close
-
-| Visual | Fields |
-|---|---|
-| Slicer, single select | `mart_area_growth[area]` |
-| Waterfall or 3 cards | Volume Effect, Price Effect, Mix Effect |
-| Clustered bar | Axis `mart_sales[home_type]`; value Median Price per sqm; legend `mart_sales[period]` |
-| Line | Axis `sale_month` (an added column: the first day of the month of `transaction_date`); value count of `transaction_number` |
-
-Check: for Area F the three effects are **+211.9m**, **+10.6m** and **+38.1m** AED.
-
-## 6. Finish
-
-Add a text box to both pages: "Simulated data. Invented areas and sales." Use the same colors as the docs: sales `#f47230`, price `#257de0`, mix `#9c9c9c`.
+- The bars on the first two pages split the change in sales value into three parts that add up exactly.
+- "Like for like" compares the same home types in both years. The plain median does not.
+- "Typical price" is the median of the matching sales in the latest 12 months.
+- All measures are in [measures.dax](measures.dax).

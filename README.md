@@ -12,11 +12,19 @@ A personal project: a small, tested data pipeline that asks **which areas are gr
 
 ## Dashboard
 
-Two pages in Power BI: [powerbi/dubai_property.pbix](powerbi/dubai_property.pbix). All areas and sales are invented.
+Three pages in Power BI: [powerbi/dubai_property.pbix](powerbi/dubai_property.pbix). All areas and sales are invented. How to use it: [dashboard guide](powerbi/dashboard-guide.md).
 
-![Dashboard page 1: where is growth coming from](docs/images/powerbi_page1.png)
+**Market overview.** Did sales grow because of more sales, higher prices or different homes? Pick one or more areas.
 
-![Dashboard page 2: one area up close](docs/images/powerbi_page2.png)
+![Market overview page](docs/images/powerbi_page1.png)
+
+**Area explorer.** What changed in one area? Pick one area.
+
+![Area explorer page](docs/images/powerbi_page2.png)
+
+**Price checker.** What does a home like this sell for? Pick type, size, status and area. A note says if there are too few sales to trust.
+
+![Price checker page](docs/images/powerbi_page3.png)
 
 ## How it works
 
@@ -80,7 +88,7 @@ Run either Airflow or the command line at one time, not both: DuckDB allows one 
 | `dags/` | The Airflow schedule for the same four steps |
 | `tests/` | End-to-end tests |
 | `outputs/sample/` | Published results and key numbers |
-| `powerbi/` | The two-page dashboard, its measures and a guide to rebuild it |
+| `powerbi/` | The three-page dashboard, its measures and a guide |
 | [Project manual](docs/project-manual.md) | The project explained in pictures |
 | [Business summary](docs/business-summary.md) | One page for a manager |
 | [Real data guide](docs/real-data-guide.md) | How to run it on DLD files you download |

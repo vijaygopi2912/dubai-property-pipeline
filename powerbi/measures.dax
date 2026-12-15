@@ -28,3 +28,73 @@ IF (
     HASONEVALUE ( mart_area_growth[area] ),
     SELECTEDVALUE ( mart_area_growth[like_for_like_price_change] )
 )
+
+// ---------- dashboard text and tools ----------
+
+// The sentence at the top of pages 1 and 2. It follows the chosen areas.
+Headline =
+VAR Chg = [Sales Value Change %]
+VAR Way = IF ( Chg >= 0, 1, -1 )
+VAR Vol = [Volume Effect] * Way
+VAR Pri = [Price Effect] * Way
+VAR Mix = [Mix Effect] * Way
+VAR Why =
+    SWITCH (
+        TRUE (),
+        Vol >= Pri && Vol >= Mix, IF ( Way = 1, "more sales", "fewer sales" ),
+        Pri >= Mix, IF ( Way = 1, "higher prices", "lower prices" ),
+        IF ( Way = 1, "a dearer mix of homes", "a cheaper mix of homes" )
+    )
+RETURN
+    "Sales value " & IF ( Way = 1, "grew ", "fell " ) & FORMAT ( ABS ( Chg ), "0.0%" ) & ", mainly from " & Why
+
+Value Against Before = FORMAT ( [Sales Value Change %], "+0.0%;-0.0%" ) & " on the year before"
+
+Count Against Before = FORMAT ( [Sales Count Change %], "+0.0%;-0.0%" ) & " on the year before"
+
+Areas Growing =
+COUNTROWS ( FILTER ( mart_area_growth, mart_area_growth[value_change_aed] > 0 ) ) & " of " & COUNTROWS ( mart_area_growth )
+
+Areas Led by Sales =
+COUNTROWS ( FILTER ( mart_area_growth, mart_area_growth[main_driver] = "more sales" ) ) + 0 & " led by more sales"
+
+Median Price Latest = CALCULATE ( [Median Price per sqm], mart_sales[period] = "current" )
+
+Median Price Before = CALCULATE ( [Median Price per sqm], mart_sales[period] = "previous" )
+
+Price Against Before =
+FORMAT ( DIVIDE ( [Median Price Latest] - [Median Price Before], [Median Price Before] ), "+0.0%;-0.0%" ) & ", not like for like"
+
+// Steps of the waterfall: last year, then the three effects. The chart adds the final total itself.
+Bridge AED =
+SWITCH (
+    SELECTEDVALUE ( bridge[step] ),
+    "Year before", [Sales Value Before],
+    "Number of sales", [Volume Effect],
+    "Prices", [Price Effect],
+    "Mix of homes", [Mix Effect]
+)
+
+Home Sales = COUNTROWS ( mart_sales )
+
+// Price checker: the middle price, and the middle half of the matching sales.
+Typical Price = MEDIAN ( mart_sales[amount_aed] )
+
+Lower Price = PERCENTILE.INC ( mart_sales[amount_aed], 0.25 )
+
+Upper Price = PERCENTILE.INC ( mart_sales[amount_aed], 0.75 )
+
+Price Range =
+IF (
+    [Home Sales] > 0,
+    "Half of these sold for AED " & FORMAT ( [Lower Price] / 1000000, "0.00" ) & "M to " & FORMAT ( [Upper Price] / 1000000, "0.00" ) & "M",
+    "No sales match. Choose fewer options."
+)
+
+Sample Check =
+SWITCH (
+    TRUE (),
+    [Home Sales] = 0, "No matching sales",
+    [Home Sales] < 30, "Few sales: read with care",
+    "Enough sales"
+)
