@@ -10,6 +10,14 @@ A personal project: a small, tested data pipeline that asks **which areas are gr
 
 ![Sales value growth split by area](docs/images/growth_split.png)
 
+## Dashboard
+
+Two pages in Power BI: [powerbi/dubai_property.pbix](powerbi/dubai_property.pbix). All areas and sales are invented.
+
+![Dashboard page 1: where is growth coming from](docs/images/powerbi_page1.png)
+
+![Dashboard page 2: one area up close](docs/images/powerbi_page2.png)
+
 ## How it works
 
 ```mermaid
@@ -72,7 +80,7 @@ Run either Airflow or the command line at one time, not both: DuckDB allows one 
 | `dags/` | The Airflow schedule for the same four steps |
 | `tests/` | End-to-end tests |
 | `outputs/sample/` | Published results and key numbers |
-| `powerbi/` | Measures and a guide to a two-page dashboard, which is not built yet |
+| `powerbi/` | The two-page dashboard, its measures and a guide to rebuild it |
 | [Project manual](docs/project-manual.md) | The project explained in pictures |
 | [Business summary](docs/business-summary.md) | One page for a manager |
 | [Interview prep](docs/interview-prep.md) | Likely questions and answers |
